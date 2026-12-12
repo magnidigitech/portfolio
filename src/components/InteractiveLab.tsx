@@ -44,13 +44,13 @@ export function InteractiveLab() {
 
   return (
     <div className="editorial-card overflow-hidden p-6 sm:p-8">
-      <div className="flex flex-col gap-4 border-b border-[#e2dfd7] pb-5 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-4 border-b border-[#e8e7e3] pb-5 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0f4c5c]">
-            Interactive Craft
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#2455ff]">
+            Live Sandboxes
           </p>
-          <h3 className="mt-1 font-serif text-2xl font-normal text-[#0c0f14]">
-            Live product &amp; growth sandboxes
+          <h3 className="font-display mt-1 text-2xl font-bold tracking-tight text-[#202020]">
+            Interactive Product Demos
           </h3>
         </div>
 

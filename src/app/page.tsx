@@ -2,10 +2,9 @@ import {
   ArrowRight,
   ArrowUpRight,
   Award,
+  BookOpen,
   Briefcase,
-  Building2,
-  Calendar,
-  CheckCircle2,
+  Cloud,
   Code2,
   GraduationCap,
   Mail,
@@ -25,14 +24,16 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { TiltCard } from "@/components/TiltCard";
 import {
   aboutData,
-  caseStudies,
   certifications,
+  cloudCaseStudy,
   contactData,
   educationItems,
   experienceItems,
   heroAchievements,
   heroData,
   leadershipData,
+  marketingCaseStudies,
+  vvgNotes,
 } from "@/data/portfolio";
 
 export default function PortfolioPage() {
@@ -46,39 +47,28 @@ export default function PortfolioPage() {
         <section
           id="home"
           tabIndex={-1}
-          className="perspective-stage architectural-grid relative border-b border-[#e2dfd7] bg-[#f8f7f4]"
+          className="perspective-stage relative border-b border-[#e8e7e3] bg-[#f6f5f1]"
         >
-          <div className="mx-auto max-w-[80rem] px-6 pb-16 pt-14 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
+          <div className="mx-auto max-w-[76rem] px-6 pb-16 pt-14 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
             <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
               <div className="lg:col-span-7">
-                <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#bfd6dc] bg-[#eef5f7] px-3.5 py-1 font-mono text-[11px] font-medium tracking-wide text-[#0f4c5c]">
+                <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#c7d4ff] bg-[#eef2ff] px-3.5 py-1 font-mono text-[11px] font-medium text-[#2455ff]">
                   <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Relocating to Edinburgh, UK · Open to UK-wide opportunities</span>
+                  <span>{heroData.locationBadge}</span>
                 </p>
 
-                <h1 className="font-serif text-4xl font-normal tracking-tight text-[#0c0f14] sm:text-6xl lg:text-[4.25rem] lg:leading-[1.03]">
-                  {heroData.name}
+                <h1 className="font-display text-4xl font-extrabold tracking-tight text-[#202020] sm:text-6xl lg:text-[3.75rem] lg:leading-[1.06]">
+                  {heroData.headline}
                 </h1>
 
-                <p className="mt-4 text-xl font-semibold tracking-tight text-[#0f4c5c] sm:text-2xl">
-                  {heroData.headline}
-                </p>
-                <p className="mt-1.5 font-mono text-xs font-medium tracking-wide text-[#646b75]">
-                  {heroData.subHeadline}
-                </p>
-
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#3d434c]">
+                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#404040]">
                   {heroData.summary}
                 </p>
 
-                <p className="mt-3.5 max-w-2xl text-sm leading-relaxed text-[#646b75]">
-                  {heroData.credentials}
-                </p>
-
-                <div className="mt-8 flex flex-wrap items-center gap-4">
+                <div className="mt-8 flex flex-wrap items-center gap-3.5">
                   <a
                     href={heroData.primaryCta.href}
-                    className="group inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#0c0f14] px-7 py-3 text-sm font-semibold text-[#f8f7f4] no-underline transition-colors hover:bg-[#0f4c5c]"
+                    className="group inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#2455ff] px-7 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#1a43d6]"
                   >
                     <span>{heroData.primaryCta.label}</span>
                     <ArrowRight
@@ -89,37 +79,36 @@ export default function PortfolioPage() {
 
                   <a
                     href={heroData.secondaryCta.href}
-                    className="inline-flex min-h-12 items-center gap-2 rounded-full border border-[#c9c4b8] bg-white px-7 py-3 text-sm font-semibold text-[#0c0f14] no-underline transition-colors hover:border-[#0c0f14] hover:bg-[#f1efe9]"
+                    className="inline-flex min-h-12 items-center gap-2 rounded-full border border-[#d0cec7] bg-white px-7 py-3 text-sm font-semibold text-[#202020] no-underline transition-colors hover:border-[#202020]"
                   >
                     <span>{heroData.secondaryCta.label}</span>
                   </a>
                 </div>
 
-                {/* Direct Recruiter Links (30-second scan) */}
+                {/* Direct Recruiter Links */}
                 <div className="mt-6 flex flex-wrap items-center gap-3">
                   <a
                     href={contactData.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#c9c4b8] bg-white px-3.5 py-1.5 font-mono text-xs font-medium text-[#0c0f14] no-underline transition-colors hover:border-[#0c0f14] hover:bg-[#f1efe9]"
+                    className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#d0cec7] bg-white px-3.5 py-1.5 font-mono text-xs font-medium text-[#202020] no-underline transition-colors hover:border-[#202020]"
                   >
                     <span>LinkedIn</span>
-                    <ArrowUpRight className="h-3.5 w-3.5 text-[#0f4c5c]" aria-hidden="true" />
+                    <ArrowUpRight className="h-3.5 w-3.5 text-[#2455ff]" aria-hidden="true" />
                   </a>
                   <a
                     href={contactData.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#c9c4b8] bg-white px-3.5 py-1.5 font-mono text-xs font-medium text-[#0c0f14] no-underline transition-colors hover:border-[#0c0f14] hover:bg-[#f1efe9]"
+                    className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#d0cec7] bg-white px-3.5 py-1.5 font-mono text-xs font-medium text-[#202020] no-underline transition-colors hover:border-[#202020]"
                   >
                     <span>GitHub</span>
-                    <ArrowUpRight className="h-3.5 w-3.5 text-[#0f4c5c]" aria-hidden="true" />
+                    <ArrowUpRight className="h-3.5 w-3.5 text-[#2455ff]" aria-hidden="true" />
                   </a>
                   <CopyEmailButton email={contactData.email} />
                 </div>
               </div>
 
-              {/* Interactive Multi-Plane 3D Executive Dossier */}
               <div className="lg:col-span-5">
                 <HeroPillarDossier />
               </div>
@@ -129,166 +118,102 @@ export default function PortfolioPage() {
             <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {heroAchievements.map((item) => (
                 <TiltCard key={item.label} maxTilt={3} className="p-6">
-                  <p className="font-serif text-4xl font-normal tracking-tight text-[#0c0f14] sm:text-[2.75rem]">
+                  <p className="font-stats text-4xl font-bold tracking-tight text-[#202020] sm:text-[2.65rem]">
                     <AnimatedCounter
                       target={item.target}
                       decimals={item.decimals}
                       suffix={item.suffix}
                     />
                   </p>
-                  <p className="mt-1.5 text-sm font-semibold text-[#0f4c5c]">
+                  <p className="mt-1.5 text-sm font-semibold text-[#2455ff]">
                     {item.label}
                   </p>
-                  <p className="mt-1 text-xs text-[#646b75]">{item.sublabel}</p>
+                  <p className="mt-1 text-xs text-[#616161]">{item.sublabel}</p>
                 </TiltCard>
               ))}
             </div>
           </div>
         </section>
 
-        {/* 01 / ABOUT & IMPACT SECTION */}
-        <section
-          id="about"
-          tabIndex={-1}
-          className="perspective-stage border-b border-[#e2dfd7] bg-white"
-        >
-          <div className="mx-auto max-w-[80rem] px-6 py-20 sm:py-28">
-            <div className="scroll-3d-reveal mb-12">
-              <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.18em] text-[#0f4c5c]">
-                  01 / ABOUT
-                </span>
-                <div className="scroll-rule h-px flex-1 bg-[#e2dfd7]" />
-              </div>
-            </div>
-
-            <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
-              <div className="scroll-3d-reveal lg:col-span-5">
-                <h2 className="font-serif text-3xl font-normal tracking-tight text-[#0c0f14] sm:text-4xl lg:leading-[1.14]">
-                  Bridging growth strategy, product engineering &amp; business analysis
-                </h2>
-                <div className="mt-6 space-y-5 text-base leading-relaxed text-[#3d434c]">
-                  {aboutData.paragraphs.map((paragraph) => (
-                    <p key={paragraph.slice(0, 24)}>{paragraph}</p>
-                  ))}
-                </div>
-              </div>
-
-              <div className="lg:col-span-7">
-                <h3 className="mb-5 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#646b75]">
-                  Impact in numbers
-                </h3>
-                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                  {aboutData.impactMetrics.map((metric) => (
-                    <TiltCard
-                      key={metric.label}
-                      maxTilt={3.5}
-                      className="scroll-3d-reveal p-6"
-                    >
-                      <p className="font-serif text-4xl font-normal tracking-tight text-[#0c0f14]">
-                        {metric.value}
-                      </p>
-                      <p className="mt-2 text-sm font-semibold text-[#0f4c5c]">
-                        {metric.label}
-                      </p>
-                      <p className="mt-2 text-xs leading-relaxed text-[#646b75]">
-                        {metric.detail}
-                      </p>
-                    </TiltCard>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 02 / FEATURED CASE STUDIES SECTION */}
+        {/* 01 / FEATURED MARKETING CASE STUDIES */}
         <section
           id="case-studies"
           tabIndex={-1}
-          className="perspective-stage border-b border-[#e2dfd7] bg-[#f8f7f4]"
+          className="perspective-stage border-b border-[#e8e7e3] bg-white"
         >
-          <div className="mx-auto max-w-[80rem] px-6 py-20 sm:py-28">
-            <div className="scroll-3d-reveal mb-12">
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
+            <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.18em] text-[#0f4c5c]">
-                  02 / CASE STUDIES
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                  01 / CASE STUDIES
                 </span>
-                <div className="scroll-rule h-px flex-1 bg-[#e2dfd7]" />
+                <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
               </div>
-              <h2 className="mt-6 font-serif text-3xl font-normal tracking-tight text-[#0c0f14] sm:text-4xl">
-                Featured marketing &amp; technology case studies
+              <h2 className="font-display mt-5 text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl">
+                Featured marketing case studies
               </h2>
             </div>
 
             <div className="space-y-8">
-              {caseStudies.map((study, index) => (
+              {marketingCaseStudies.map((study, index) => (
                 <TiltCard
                   key={study.title}
-                  maxTilt={2.2}
+                  maxTilt={2}
                   className="scroll-3d-focus p-6 sm:p-10"
                 >
                   <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
                     <div className="lg:col-span-7">
                       <div className="flex flex-wrap items-center gap-3">
-                        <span className="font-mono text-xs font-semibold text-[#646b75]">
+                        <span className="font-mono text-xs font-semibold text-[#616161]">
                           0{index + 1}
                         </span>
-                        <span className="inline-flex items-center rounded-full border border-[#bfd6dc] bg-[#eef5f7] px-3 py-0.5 font-mono text-[11px] font-medium text-[#0f4c5c]">
+                        <span className="inline-flex items-center rounded-full border border-[#c7d4ff] bg-[#eef2ff] px-3 py-0.5 font-mono text-[11px] font-medium text-[#2455ff]">
                           {study.category}
                         </span>
                       </div>
 
-                      <h3 className="mt-3 font-serif text-2xl font-normal tracking-tight text-[#0c0f14] sm:text-[1.85rem]">
+                      <h3 className="font-display mt-3 text-2xl font-bold tracking-tight text-[#202020] sm:text-[1.75rem]">
                         {study.title}
                       </h3>
 
                       <dl className="mt-5 space-y-3 text-sm leading-relaxed">
                         <div className="grid gap-1 sm:grid-cols-12">
-                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#646b75] sm:col-span-3">
-                            Background
-                          </dt>
-                          <dd className="text-[#3d434c] sm:col-span-9">
-                            {study.background}
-                          </dd>
-                        </div>
-                        <div className="grid gap-1 sm:grid-cols-12">
-                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#646b75] sm:col-span-3">
+                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#616161] sm:col-span-3">
                             Challenge
                           </dt>
-                          <dd className="text-[#3d434c] sm:col-span-9">
+                          <dd className="text-[#404040] sm:col-span-9">
                             {study.challenge}
                           </dd>
                         </div>
                         <div className="grid gap-1 sm:grid-cols-12">
-                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#646b75] sm:col-span-3">
+                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#616161] sm:col-span-3">
                             Strategy
                           </dt>
-                          <dd className="text-[#3d434c] sm:col-span-9">
+                          <dd className="text-[#404040] sm:col-span-9">
                             {study.strategy}
                           </dd>
                         </div>
                         <div className="grid gap-1 sm:grid-cols-12">
-                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#646b75] sm:col-span-3">
+                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#616161] sm:col-span-3">
                             Contribution
                           </dt>
-                          <dd className="text-[#3d434c] sm:col-span-9">
+                          <dd className="text-[#404040] sm:col-span-9">
                             {study.contribution}
                           </dd>
                         </div>
                         <div className="grid gap-1 sm:grid-cols-12">
-                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#646b75] sm:col-span-3">
+                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#616161] sm:col-span-3">
                             Results
                           </dt>
-                          <dd className="font-medium text-[#0c0f14] sm:col-span-9">
+                          <dd className="font-medium text-[#202020] sm:col-span-9">
                             {study.results}
                           </dd>
                         </div>
                         <div className="grid gap-1 sm:grid-cols-12">
-                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#646b75] sm:col-span-3">
-                            Key Learning
+                          <dt className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#616161] sm:col-span-3">
+                            Takeaway
                           </dt>
-                          <dd className="text-[#3d434c] sm:col-span-9">
+                          <dd className="text-[#404040] sm:col-span-9">
                             {study.takeaway}
                           </dd>
                         </div>
@@ -298,7 +223,7 @@ export default function PortfolioPage() {
                         {study.tools.map((tool) => (
                           <span
                             key={tool}
-                            className="rounded-md bg-[#f1efe9] px-2.5 py-1 font-mono text-[11px] font-medium text-[#3d434c]"
+                            className="rounded-md bg-[#f6f5f1] px-2.5 py-1 font-mono text-[11px] font-medium text-[#404040]"
                           >
                             {tool}
                           </span>
@@ -306,22 +231,22 @@ export default function PortfolioPage() {
                       </div>
 
                       {study.note && (
-                        <p className="mt-4 border-l-2 border-[#e2dfd7] pl-3 text-xs leading-relaxed text-[#646b75]">
+                        <p className="mt-4 border-l-2 border-[#e8e7e3] pl-3 text-xs leading-relaxed text-[#616161]">
                           {study.note}
                         </p>
                       )}
                     </div>
 
-                    <div className="grid grid-cols-2 gap-3 border-t border-[#e2dfd7] pt-6 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+                    <div className="grid grid-cols-2 gap-3 border-t border-[#e8e7e3] pt-6 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
                       {study.metrics.map((m) => (
                         <div
                           key={m.label}
-                          className="rounded-xl border border-[#e2dfd7] bg-[#f8f7f4] p-4"
+                          className="rounded-xl border border-[#e8e7e3] bg-[#f6f5f1] p-4"
                         >
-                          <p className="font-serif text-2xl font-normal tracking-tight text-[#0c0f14] sm:text-3xl">
+                          <p className="font-stats text-2xl font-bold tracking-tight text-[#202020] sm:text-3xl">
                             {m.value}
                           </p>
-                          <p className="mt-1 font-mono text-[11px] text-[#646b75]">
+                          <p className="mt-1 font-mono text-[11px] text-[#616161]">
                             {m.label}
                           </p>
                         </div>
@@ -334,33 +259,88 @@ export default function PortfolioPage() {
           </div>
         </section>
 
-        {/* 03 / PROJECTS & COMMERCIAL PORTFOLIO SECTION */}
+        {/* 02 / ABOUT & PERSONAL TIMELINE */}
+        <section
+          id="about"
+          tabIndex={-1}
+          className="perspective-stage border-b border-[#e8e7e3] bg-[#f6f5f1]"
+        >
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
+            <div className="scroll-3d-reveal mb-10">
+              <div className="flex items-center gap-4">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                  02 / MY STORY
+                </span>
+                <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
+              </div>
+            </div>
+
+            <div className="grid gap-12 lg:grid-cols-12 lg:gap-14">
+              <div className="scroll-3d-reveal lg:col-span-7">
+                <h2 className="font-display text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl lg:leading-[1.15]">
+                  {aboutData.heading}
+                </h2>
+                <div className="mt-6 space-y-4 text-base leading-relaxed text-[#404040]">
+                  {aboutData.paragraphs.map((paragraph) => (
+                    <p key={paragraph.slice(0, 24)}>{paragraph}</p>
+                  ))}
+                </div>
+              </div>
+
+              <div className="lg:col-span-5">
+                <div className="scroll-3d-reveal editorial-card p-6 sm:p-7">
+                  <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#616161]">
+                    Personal Timeline
+                  </h3>
+                  <ol className="mt-5 space-y-4 border-l border-[#e8e7e3] pl-5">
+                    {aboutData.timeline.map((item) => (
+                      <li key={item.period} className="relative">
+                        <span
+                          aria-hidden="true"
+                          className="absolute -left-[1.55rem] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-[#2455ff] bg-white"
+                        />
+                        <p className="font-mono text-xs font-semibold text-[#2455ff]">
+                          {item.period}
+                        </p>
+                        <p className="mt-0.5 text-sm font-medium text-[#202020]">
+                          {item.milestone}
+                        </p>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 03 / DIGITAL PRODUCTS, WEBSITES & CLOUD IMPACT */}
         <section
           id="projects"
           tabIndex={-1}
-          className="perspective-stage border-b border-[#e2dfd7] bg-white"
+          className="perspective-stage border-b border-[#e8e7e3] bg-white"
         >
-          <div className="mx-auto max-w-[80rem] px-6 py-20 sm:py-28">
-            <div className="scroll-3d-reveal mb-12">
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
+            <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.18em] text-[#0f4c5c]">
-                  03 / PROJECTS
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                  03 / DIGITAL PRODUCTS &amp; WEBSITES
                 </span>
-                <div className="scroll-rule h-px flex-1 bg-[#e2dfd7]" />
+                <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
               </div>
 
-              <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-                <h2 className="font-serif text-3xl font-normal tracking-tight text-[#0c0f14] sm:text-4xl">
-                  Digital products, applications &amp; websites
+              <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+                <h2 className="font-display text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl">
+                  Digital products &amp; client websites
                 </h2>
 
                 <a
                   href="https://github.com/magnidigitech"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-10 items-center gap-2 self-start rounded-full border border-[#c9c4b8] bg-white px-4 py-2 text-xs font-semibold text-[#0c0f14] no-underline transition-colors hover:border-[#0c0f14]"
+                  className="inline-flex min-h-10 items-center gap-2 self-start rounded-full border border-[#d0cec7] bg-white px-4 py-2 text-xs font-semibold text-[#202020] no-underline transition-colors hover:border-[#202020]"
                 >
-                  <Code2 className="h-4 w-4 text-[#0f4c5c]" aria-hidden="true" />
+                  <Code2 className="h-4 w-4 text-[#2455ff]" aria-hidden="true" />
                   <span>GitHub: magnidigitech</span>
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
@@ -372,35 +352,80 @@ export default function PortfolioPage() {
             </div>
 
             <ProjectsShowcase />
+
+            {/* Dedicated Technology & Cloud Impact Block */}
+            <div className="scroll-3d-reveal mt-12 editorial-card p-6 sm:p-8">
+              <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
+                <div className="lg:col-span-7">
+                  <div className="flex items-center gap-2">
+                    <Cloud className="h-4 w-4 text-[#2455ff]" aria-hidden="true" />
+                    <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#2455ff]">
+                      {cloudCaseStudy.category}
+                    </span>
+                  </div>
+                  <h3 className="font-display mt-2 text-xl font-bold text-[#202020]">
+                    {cloudCaseStudy.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#404040]">
+                    {cloudCaseStudy.contribution}
+                  </p>
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {cloudCaseStudy.tools.map((tool) => (
+                      <span
+                        key={tool}
+                        className="rounded-md bg-[#f6f5f1] px-2.5 py-1 font-mono text-[11px] font-medium text-[#404040]"
+                      >
+                        {tool}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-3 gap-3 lg:col-span-5">
+                  {cloudCaseStudy.results.map((r) => (
+                    <div
+                      key={r.label}
+                      className="rounded-xl border border-[#e8e7e3] bg-[#f6f5f1] p-3.5 text-center"
+                    >
+                      <p className="font-stats text-2xl font-bold text-[#202020]">
+                        {r.value}
+                      </p>
+                      <p className="mt-1 font-mono text-[10px] leading-tight text-[#616161]">
+                        {r.label}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
-        {/* 04 / EXPERIENCE SECTION (Sticky Left Rail + 3D Cards) */}
+        {/* 04 / EXPERIENCE SECTION */}
         <section
           id="experience"
           tabIndex={-1}
-          className="perspective-stage border-b border-[#e2dfd7] bg-[#f8f7f4]"
+          className="perspective-stage border-b border-[#e8e7e3] bg-[#f6f5f1]"
         >
-          <div className="mx-auto max-w-[80rem] px-6 py-20 sm:py-28">
-            <div className="scroll-3d-reveal mb-12">
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
+            <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.18em] text-[#0f4c5c]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
                   04 / EXPERIENCE
                 </span>
-                <div className="scroll-rule h-px flex-1 bg-[#e2dfd7]" />
+                <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
               </div>
             </div>
 
             <div className="grid gap-12 lg:grid-cols-12">
               <div className="lg:col-span-4">
                 <div className="scroll-3d-reveal lg:sticky lg:top-28">
-                  <h2 className="font-serif text-3xl font-normal tracking-tight text-[#0c0f14] sm:text-4xl">
+                  <h2 className="font-display text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl">
                     Professional experience
                   </h2>
-                  <p className="mt-4 text-sm leading-relaxed text-[#3d434c]">
-                    A track record spanning agency co-founding, paid media
-                    delivery, full-stack web engineering, Azure cloud
-                    optimisation, and web security.
+                  <p className="mt-4 text-sm leading-relaxed text-[#404040]">
+                    Agency leadership, paid media delivery, web engineering,
+                    Azure cloud optimisation, and security testing.
                   </p>
                 </div>
               </div>
@@ -411,15 +436,15 @@ export default function PortfolioPage() {
                     key={`${item.role}-${item.company}`}
                     className="scroll-3d-reveal editorial-card p-6 sm:p-8"
                   >
-                    <div className="flex flex-col gap-3 border-b border-[#e2dfd7] pb-5 sm:flex-row sm:items-start sm:justify-between">
+                    <div className="flex flex-col gap-3 border-b border-[#e8e7e3] pb-5 sm:flex-row sm:items-start sm:justify-between">
                       <div>
-                        <h3 className="text-xl font-semibold tracking-tight text-[#0c0f14]">
+                        <h3 className="font-display text-xl font-bold tracking-tight text-[#202020]">
                           {item.role}
                         </h3>
-                        <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#3d434c]">
-                          <span className="inline-flex items-center gap-1.5 font-medium text-[#0c0f14]">
+                        <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#404040]">
+                          <span className="inline-flex items-center gap-1.5 font-medium text-[#202020]">
                             <Briefcase
-                              className="h-4 w-4 text-[#0f4c5c]"
+                              className="h-4 w-4 text-[#2455ff]"
                               aria-hidden="true"
                             />
                             {item.company}
@@ -429,7 +454,7 @@ export default function PortfolioPage() {
                               href={item.website}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#0f4c5c] underline decoration-[#bfd6dc] underline-offset-4 hover:text-[#0a3642]"
+                              className="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#2455ff] underline decoration-[#c7d4ff] underline-offset-4 hover:text-[#1a43d6]"
                             >
                               <span>magnidigitech.com</span>
                               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -438,29 +463,29 @@ export default function PortfolioPage() {
                         </div>
                       </div>
 
-                      <div className="flex flex-wrap items-center gap-2 font-mono text-xs text-[#646b75] sm:text-right">
-                        <span className="rounded-full bg-[#f1efe9] px-3 py-1 font-medium text-[#0c0f14]">
+                      <div className="flex flex-wrap items-center gap-2 font-mono text-xs text-[#616161] sm:text-right">
+                        <span className="rounded-full bg-[#f6f5f1] px-3 py-1 font-medium text-[#202020]">
                           {item.period}
                         </span>
-                        <span className="rounded-full border border-[#e2dfd7] px-3 py-1">
+                        <span className="rounded-full border border-[#e8e7e3] px-3 py-1">
                           {item.location}
                         </span>
                       </div>
                     </div>
 
                     {item.summary && (
-                      <p className="mt-4 text-sm leading-relaxed text-[#3d434c] sm:text-base">
+                      <p className="mt-4 text-sm leading-relaxed text-[#404040] sm:text-base">
                         {item.summary}
                       </p>
                     )}
 
                     {item.highlights && (
-                      <ul className="mt-5 space-y-2.5 text-sm leading-relaxed text-[#3d434c] sm:text-base">
+                      <ul className="mt-5 space-y-2.5 text-sm leading-relaxed text-[#404040] sm:text-base">
                         {item.highlights.map((bullet) => (
                           <li key={bullet} className="flex gap-3">
                             <span
                               aria-hidden="true"
-                              className="mt-2.5 h-1 w-3 shrink-0 rounded-full bg-[#0f4c5c]"
+                              className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#2455ff]"
                             />
                             <span>{bullet}</span>
                           </li>
@@ -478,17 +503,17 @@ export default function PortfolioPage() {
         <section
           id="skills"
           tabIndex={-1}
-          className="perspective-stage border-b border-[#e2dfd7] bg-white"
+          className="perspective-stage border-b border-[#e8e7e3] bg-white"
         >
-          <div className="mx-auto max-w-[80rem] px-6 py-20 sm:py-28">
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.18em] text-[#0f4c5c]">
-                  05 / CAPABILITIES
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                  05 / SKILLS &amp; TOOLS
                 </span>
-                <div className="scroll-rule h-px flex-1 bg-[#e2dfd7]" />
+                <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
               </div>
-              <h2 className="mt-6 font-serif text-3xl font-normal tracking-tight text-[#0c0f14] sm:text-4xl">
+              <h2 className="font-display mt-5 text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl">
                 Skills and tools
               </h2>
             </div>
@@ -497,28 +522,28 @@ export default function PortfolioPage() {
           </div>
         </section>
 
-        {/* 06 / EDUCATION, CERTIFICATIONS & LEADERSHIP SECTION */}
+        {/* 06 / EDUCATION, CERTIFICATIONS & LEADERSHIP */}
         <section
           id="education"
           tabIndex={-1}
-          className="perspective-stage border-b border-[#e2dfd7] bg-[#f8f7f4]"
+          className="perspective-stage border-b border-[#e8e7e3] bg-[#f6f5f1]"
         >
-          <div className="mx-auto max-w-[80rem] px-6 py-20 sm:py-28">
-            <div className="scroll-3d-reveal mb-12">
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
+            <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.18em] text-[#0f4c5c]">
-                  06 / CREDENTIALS
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                  06 / EDUCATION &amp; CREDENTIALS
                 </span>
-                <div className="scroll-rule h-px flex-1 bg-[#e2dfd7]" />
+                <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
               </div>
-              <h2 className="mt-6 font-serif text-3xl font-normal tracking-tight text-[#0c0f14] sm:text-4xl">
+              <h2 className="font-display mt-5 text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl">
                 Education, certifications &amp; leadership
               </h2>
             </div>
 
             <div className="grid gap-8 lg:grid-cols-12">
               <div className="space-y-5 lg:col-span-6">
-                <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#646b75]">
+                <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#616161]">
                   Education
                 </h3>
                 {educationItems.map((edu) => (
@@ -527,21 +552,21 @@ export default function PortfolioPage() {
                     className="scroll-3d-reveal editorial-card p-6"
                   >
                     <div className="flex items-start gap-3.5">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef5f7] text-[#0f4c5c]">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef2ff] text-[#2455ff]">
                         <GraduationCap className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <div>
-                        <h4 className="text-base font-semibold text-[#0c0f14]">
+                        <h4 className="font-display text-base font-bold text-[#202020]">
                           {edu.degree}
                         </h4>
-                        <p className="mt-0.5 text-sm text-[#3d434c]">
+                        <p className="mt-0.5 text-sm text-[#404040]">
                           {edu.institution}
                         </p>
                         <div className="mt-3 flex flex-wrap gap-2 font-mono text-xs">
-                          <span className="rounded-full bg-[#f1efe9] px-2.5 py-0.5 text-[#3d434c]">
+                          <span className="rounded-full bg-[#f6f5f1] px-2.5 py-0.5 text-[#404040]">
                             {edu.period}
                           </span>
-                          <span className="rounded-full bg-[#eef5f7] px-2.5 py-0.5 font-semibold text-[#0f4c5c]">
+                          <span className="rounded-full bg-[#eef2ff] px-2.5 py-0.5 font-semibold text-[#2455ff]">
                             {edu.grade}
                           </span>
                         </div>
@@ -551,22 +576,22 @@ export default function PortfolioPage() {
                 ))}
 
                 <div className="pt-2">
-                  <h3 className="mb-4 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#646b75]">
-                    Leadership and recognition
+                  <h3 className="mb-4 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#616161]">
+                    Leadership
                   </h3>
                   <div className="scroll-3d-reveal editorial-card p-6">
                     <div className="flex items-start gap-3.5">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef5f7] text-[#0f4c5c]">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef2ff] text-[#2455ff]">
                         <Award className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <div>
-                        <h4 className="text-base font-semibold text-[#0c0f14]">
+                        <h4 className="font-display text-base font-bold text-[#202020]">
                           {leadershipData.role} — {leadershipData.organisation}
                         </h4>
-                        <p className="mt-0.5 font-mono text-xs text-[#646b75]">
+                        <p className="mt-0.5 font-mono text-xs text-[#616161]">
                           {leadershipData.period}
                         </p>
-                        <p className="mt-2.5 text-sm leading-relaxed text-[#3d434c]">
+                        <p className="mt-2.5 text-sm leading-relaxed text-[#404040]">
                           {leadershipData.description}
                         </p>
                       </div>
@@ -576,21 +601,21 @@ export default function PortfolioPage() {
               </div>
 
               <div className="lg:col-span-6">
-                <h3 className="mb-4 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#646b75]">
-                  Certifications and professional development
+                <h3 className="mb-4 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#616161]">
+                  Certifications
                 </h3>
                 <div className="scroll-3d-reveal editorial-card p-6 sm:p-8">
-                  <ul className="divide-y divide-[#f1efe9]">
+                  <ul className="divide-y divide-[#e8e7e3]">
                     {certifications.map((cert) => (
                       <li
                         key={cert}
                         className="flex items-start gap-3 py-4 first:pt-0 last:pb-0"
                       >
                         <ShieldCheck
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#0f4c5c]"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[#2455ff]"
                           aria-hidden="true"
                         />
-                        <span className="text-sm font-medium text-[#0c0f14]">
+                        <span className="text-sm font-medium text-[#202020]">
                           {cert}
                         </span>
                       </li>
@@ -602,125 +627,119 @@ export default function PortfolioPage() {
           </div>
         </section>
 
-        {/* 07 / UK AVAILABILITY & CONTACT SECTION */}
+        {/* 07 / VVG NOTES */}
+        <section
+          id="notes"
+          tabIndex={-1}
+          className="perspective-stage border-b border-[#e8e7e3] bg-white"
+        >
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
+            <div className="scroll-3d-reveal mb-10">
+              <div className="flex items-center gap-4">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                  07 / VVG NOTES
+                </span>
+                <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
+              </div>
+              <h2 className="font-display mt-5 text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl">
+                VVG Notes
+              </h2>
+              <p className="mt-3 max-w-2xl text-sm text-[#616161]">
+                Upcoming field notes on paid media, creative strategy, and
+                building digital products—launching alongside my move to
+                Edinburgh.
+              </p>
+            </div>
+
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {vvgNotes.map((note) => (
+                <div
+                  key={note.title}
+                  className="scroll-3d-reveal editorial-card flex flex-col justify-between p-6"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="rounded-full bg-[#eef2ff] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#2455ff]">
+                        {note.tag}
+                      </span>
+                      <span className="font-mono text-[10px] text-[#616161]">
+                        {note.status}
+                      </span>
+                    </div>
+                    <h3 className="font-display mt-3 text-base font-bold leading-snug text-[#202020]">
+                      {note.title}
+                    </h3>
+                  </div>
+
+                  <div className="mt-4 flex items-center gap-1.5 font-mono text-[11px] text-[#616161]">
+                    <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Publishing soon</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 08 / UK AVAILABILITY & CONTACT */}
         <section
           id="contact"
           tabIndex={-1}
-          className="perspective-stage bg-white"
+          className="perspective-stage bg-[#f6f5f1]"
         >
-          <div className="mx-auto max-w-[80rem] px-6 py-20 sm:py-28">
+          <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <TiltCard
-              maxTilt={2.2}
+              maxTilt={2}
               variant="dark"
               className="scroll-3d-reveal overflow-hidden p-8 sm:p-14"
             >
               <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-7">
-                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#8fd3e3]">
-                    07 / Available for UK Opportunities
+                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#7ca0ff]">
+                    08 / Contact
                   </p>
-                  <h2 className="mt-3 font-serif text-3xl font-normal tracking-tight text-[#f8f7f4] sm:text-4xl lg:text-5xl">
-                    Let&apos;s connect
+                  <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-[#f6f5f1] sm:text-4xl lg:text-5xl">
+                    {contactData.heading}
                   </h2>
-                  <p className="mt-5 max-w-xl text-base leading-relaxed text-[#c6ccd4]">
+                  <p className="mt-4 max-w-xl text-base leading-relaxed text-[#d4d4d4]">
                     {contactData.intro}
                   </p>
-
-                  <ul className="mt-6 space-y-2.5 text-sm text-[#e2e8f0]">
-                    {contactData.ukAvailability.map((line) => (
-                      <li key={line} className="flex items-start gap-2.5">
-                        <CheckCircle2
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#5eead4]"
-                          aria-hidden="true"
-                        />
-                        <span>{line}</span>
-                      </li>
-                    ))}
-                  </ul>
 
                   <div className="mt-8 flex flex-wrap gap-3.5">
                     <a
                       href={`mailto:${contactData.email}`}
-                      className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#f8f7f4] px-6 py-3 text-sm font-semibold text-[#0c0f14] no-underline transition-colors hover:bg-[#d8e9ed]"
+                      className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#2455ff] px-6 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#1a43d6]"
                     >
                       <Mail className="h-4 w-4" aria-hidden="true" />
-                      <span>{contactData.email}</span>
+                      <span>Email Me</span>
                     </a>
                     <a
                       href={contactData.linkedin}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-12 items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-[#f8f7f4] no-underline transition-colors hover:border-white/50 hover:bg-white/10"
+                      className="inline-flex min-h-12 items-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-[#f6f5f1] no-underline transition-colors hover:border-white/50 hover:bg-white/10"
                     >
-                      <span>LinkedIn</span>
+                      <span>Connect on LinkedIn</span>
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                     </a>
                   </div>
                 </div>
 
                 <div className="rounded-2xl border border-white/12 bg-white/[0.04] p-6 lg:col-span-5">
-                  <dl className="space-y-5 text-sm">
-                    <div className="flex items-start gap-3">
-                      <MapPin
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#8fd3e3]"
-                        aria-hidden="true"
-                      />
-                      <div>
-                        <dt className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#9aa3af]">
-                          Location
+                  <dl className="space-y-4 text-sm">
+                    {contactData.ukDetails.map((detail) => (
+                      <div
+                        key={detail.label}
+                        className="border-b border-white/10 pb-3 last:border-b-0 last:pb-0"
+                      >
+                        <dt className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#a3a3a3]">
+                          {detail.label}
                         </dt>
-                        <dd className="mt-1 font-medium text-[#f8f7f4]">
-                          {contactData.location}
+                        <dd className="mt-0.5 font-medium text-[#f6f5f1]">
+                          {detail.value}
                         </dd>
                       </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <Calendar
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#8fd3e3]"
-                        aria-hidden="true"
-                      />
-                      <div>
-                        <dt className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#9aa3af]">
-                          UK Right to Work
-                        </dt>
-                        <dd className="mt-1 font-medium text-[#f8f7f4]">
-                          {contactData.rightToWork}
-                        </dd>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <Building2
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#8fd3e3]"
-                        aria-hidden="true"
-                      />
-                      <div>
-                        <dt className="font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#9aa3af]">
-                          Company &amp; Code
-                        </dt>
-                        <dd className="mt-1.5 flex flex-wrap gap-4">
-                          <a
-                            href={contactData.company}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 font-medium text-[#8fd3e3] hover:underline"
-                          >
-                            <span>Magni Digitech</span>
-                            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                          </a>
-                          <a
-                            href={contactData.github}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 font-medium text-[#8fd3e3] hover:underline"
-                          >
-                            <span>GitHub</span>
-                            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                          </a>
-                        </dd>
-                      </div>
-                    </div>
+                    ))}
                   </dl>
                 </div>
               </div>
@@ -729,21 +748,26 @@ export default function PortfolioPage() {
         </section>
       </main>
 
-      <footer className="border-t border-[#e2dfd7] bg-[#f8f7f4]">
-        <div className="mx-auto flex max-w-[80rem] flex-col items-start justify-between gap-4 px-6 py-8 text-xs text-[#646b75] sm:flex-row sm:items-center">
-          <p>© 2026 Venkata Vivek Ghanta.</p>
+      <footer className="border-t border-[#e8e7e3] bg-white">
+        <div className="mx-auto flex max-w-[76rem] flex-col items-start justify-between gap-4 px-6 py-8 text-xs text-[#616161] sm:flex-row sm:items-center">
+          <p>
+            <span className="font-display font-bold text-[#202020]">
+              VVG<span className="text-[#2455ff]">.</span>
+            </span>{" "}
+            © 2026 Venkata Vivek Ghanta.
+          </p>
           <div className="flex flex-wrap items-center gap-6">
             <a
               href={`mailto:${contactData.email}`}
-              className="text-[#3d434c] no-underline hover:text-[#0c0f14]"
+              className="text-[#404040] no-underline hover:text-[#202020]"
             >
-              Email
+              {contactData.email}
             </a>
             <a
               href={contactData.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#3d434c] no-underline hover:text-[#0c0f14]"
+              className="text-[#404040] no-underline hover:text-[#202020]"
             >
               LinkedIn
             </a>
@@ -751,7 +775,7 @@ export default function PortfolioPage() {
               href={contactData.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#3d434c] no-underline hover:text-[#0c0f14]"
+              className="text-[#404040] no-underline hover:text-[#202020]"
             >
               GitHub
             </a>
@@ -759,7 +783,7 @@ export default function PortfolioPage() {
               href={contactData.company}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#3d434c] no-underline hover:text-[#0c0f14]"
+              className="text-[#404040] no-underline hover:text-[#202020]"
             >
               Magni Digitech
             </a>

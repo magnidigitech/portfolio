@@ -5,108 +5,54 @@ import { Layers } from "lucide-react";
 import { TiltCard } from "@/components/TiltCard";
 import { heroData, skillGroups } from "@/data/portfolio";
 
-type DossierTab = "overview" | "growth" | "engineering";
-
-const dossierViews: Record<
-  DossierTab,
-  { label: string; items: { label: string; value: string }[] }
-> = {
-  overview: {
-    label: "Overview",
-    items: heroData.snapshot,
-  },
-  growth: {
-    label: "Growth",
-    items: [
-      { label: "Brand Accounts", value: "15 active accounts managed" },
-      { label: "Social Reach", value: "6.17M views in 90 days" },
-      { label: "Event Acquisition", value: "523 leads · ~INR 13.38 / lead" },
-      { label: "Channels", value: "Google Ads, Meta Ads, GA4, Content" },
-    ],
-  },
-  engineering: {
-    label: "Tech & Cloud",
-    items: [
-      { label: "Frontend", value: "Next.js, React, TypeScript, Tailwind" },
-      { label: "Backend & Data", value: "Node.js, Express, PostgreSQL, Prisma" },
-      { label: "Cloud Impact", value: "60% Azure SQL pool cost reduction" },
-      { label: "Security", value: "Penetration testing across 10 sites" },
-    ],
-  },
-};
-
 export function HeroPillarDossier() {
-  const [activeTab, setActiveTab] = useState<DossierTab>("overview");
-  const current = dossierViews[activeTab];
-
   return (
     <div className="relative">
-      {/* Recessed 3D architectural back-plane */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-3.5 -right-3.5 inset-x-3.5 top-3.5 rounded-[1.5rem] border border-[#c9c4b8] bg-[#f1efe9]"
+        className="pointer-events-none absolute -bottom-3 -right-3 inset-x-3 top-3 rounded-[1.5rem] border border-[#d0cec7] bg-[#efede7]"
       />
 
       <TiltCard
-        maxTilt={4.5}
+        maxTilt={4}
         variant="dark"
         className="hero-depth-card relative overflow-hidden p-7 sm:p-8"
       >
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
-          <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#9aa3af]">
-            Executive Dossier
+        <div className="flex items-center justify-between border-b border-white/10 pb-4">
+          <span className="font-display text-lg font-extrabold tracking-tight text-[#f6f5f1]">
+            VVG<span className="text-[#2455ff]">.</span>
           </span>
-          <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-0.5 font-mono text-[11px] font-medium text-[#d8e9ed]">
+          <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-0.5 font-mono text-[11px] font-medium text-[#e8e7e3]">
             <span
               aria-hidden="true"
-              className="h-1.5 w-1.5 rounded-full bg-[#5eead4]"
+              className="h-1.5 w-1.5 rounded-full bg-[#2455ff]"
             />
-            UK Open
+            Digital Marketer · Builder
           </span>
         </div>
 
-        {/* Interactive Pillar Tabs */}
-        <div
-          role="tablist"
-          aria-label="Executive dossier views"
-          className="mt-4 grid grid-cols-3 gap-1 rounded-xl border border-white/10 bg-white/[0.04] p-1"
-        >
-          {(Object.keys(dossierViews) as DossierTab[]).map((key) => {
-            const selected = activeTab === key;
-            return (
-              <button
-                key={key}
-                role="tab"
-                type="button"
-                aria-selected={selected}
-                onClick={() => setActiveTab(key)}
-                className={`min-h-8 rounded-lg px-2 py-1 font-mono text-[11px] font-medium transition-colors cursor-pointer ${
-                  selected
-                    ? "bg-[#f8f7f4] text-[#0c0f14]"
-                    : "text-[#9aa3af] hover:text-[#f8f7f4]"
-                }`}
-              >
-                {dossierViews[key].label}
-              </button>
-            );
-          })}
-        </div>
+        <p className="mt-5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#a3a3a3]">
+          Core Focus Mix
+        </p>
 
-        <dl className="mt-5 space-y-3.5">
-          {current.items.map((item) => (
+        <div className="mt-4 space-y-4">
+          {heroData.focusPillars.map((pillar) => (
             <div
-              key={item.label}
-              className="border-b border-white/10 pb-3 last:border-b-0 last:pb-0"
+              key={pillar.area}
+              className="rounded-xl border border-white/10 bg-white/[0.04] p-4"
             >
-              <dt className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-[#9aa3af]">
-                {item.label}
-              </dt>
-              <dd className="mt-1 text-sm font-medium text-[#f8f7f4]">
-                {item.value}
-              </dd>
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="font-display text-sm font-semibold text-[#f6f5f1]">
+                  {pillar.area}
+                </span>
+                <span className="font-stats text-lg font-bold text-[#7ca0ff]">
+                  {pillar.share}
+                </span>
+              </div>
+              <p className="mt-1 text-xs text-[#a3a3a3]">{pillar.detail}</p>
             </div>
           ))}
-        </dl>
+        </div>
       </TiltCard>
     </div>
   );
@@ -160,8 +106,8 @@ export function SkillsExplorer() {
               onClick={() => setFilter(item.id)}
               className={`min-h-10 rounded-full px-4 py-1.5 font-mono text-xs font-medium transition-colors cursor-pointer ${
                 selected
-                  ? "bg-[#0c0f14] text-[#f8f7f4]"
-                  : "border border-[#c9c4b8] bg-[#f8f7f4] text-[#3d434c] hover:border-[#0c0f14] hover:text-[#0c0f14]"
+                  ? "bg-[#202020] text-[#f6f5f1]"
+                  : "border border-[#d0cec7] bg-[#f6f5f1] text-[#404040] hover:border-[#202020] hover:text-[#202020]"
               }`}
             >
               {item.label}
@@ -172,13 +118,10 @@ export function SkillsExplorer() {
 
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {visibleGroups.map((group) => (
-          <div
-            key={group.category}
-            className="editorial-card p-6 sm:p-7"
-          >
-            <div className="flex items-center gap-2.5 border-b border-[#e2dfd7] pb-3.5">
-              <Layers className="h-4 w-4 text-[#0f4c5c]" aria-hidden="true" />
-              <h3 className="text-base font-semibold text-[#0c0f14]">
+          <div key={group.category} className="editorial-card p-6 sm:p-7">
+            <div className="flex items-center gap-2.5 border-b border-[#e8e7e3] pb-3.5">
+              <Layers className="h-4 w-4 text-[#2455ff]" aria-hidden="true" />
+              <h3 className="font-display text-base font-bold text-[#202020]">
                 {group.category}
               </h3>
             </div>
@@ -187,7 +130,7 @@ export function SkillsExplorer() {
               {group.items.map((skill) => (
                 <li
                   key={skill}
-                  className="rounded-lg border border-[#e2dfd7] bg-[#f8f7f4] px-3 py-1 text-xs font-medium text-[#3d434c] transition-colors hover:border-[#0f4c5c] hover:text-[#0f4c5c]"
+                  className="rounded-lg border border-[#e8e7e3] bg-[#f6f5f1] px-3 py-1 text-xs font-medium text-[#404040] transition-colors hover:border-[#2455ff] hover:text-[#2455ff]"
                 >
                   {skill}
                 </li>

@@ -4,18 +4,17 @@ export interface NavItem {
   id: string;
 }
 
-export interface ImpactMetric {
-  value: string;
-  label: string;
-  detail: string;
-}
-
 export interface HeroAchievement {
   target: number;
   decimals?: number;
   suffix?: string;
   label: string;
   sublabel: string;
+}
+
+export interface TimelineMilestone {
+  period: string;
+  milestone: string;
 }
 
 export interface ExperienceItem {
@@ -46,7 +45,10 @@ export interface ProjectItem {
   name: string;
   subtitle: string;
   kind: "application" | "website";
-  description: string;
+  categoryTag: "Digital Products" | "Websites" | "E-commerce" | "Education";
+  problem: string;
+  contribution: string;
+  outcome?: string;
   stack?: string[];
   website?: string;
 }
@@ -63,32 +65,35 @@ export interface EducationItem {
   grade: string;
 }
 
+export interface NoteTopic {
+  title: string;
+  tag: string;
+  status: string;
+}
+
 export const navigationItems: NavItem[] = [
   { label: "Home", href: "#home", id: "home" },
-  { label: "About", href: "#about", id: "about" },
   { label: "Case Studies", href: "#case-studies", id: "case-studies" },
+  { label: "About", href: "#about", id: "about" },
   { label: "Projects", href: "#projects", id: "projects" },
   { label: "Experience", href: "#experience", id: "experience" },
   { label: "Skills", href: "#skills", id: "skills" },
-  { label: "Education", href: "#education", id: "education" },
+  { label: "Notes", href: "#notes", id: "notes" },
   { label: "Contact", href: "#contact", id: "contact" },
 ];
 
 export const heroData = {
-  name: "Venkata Vivek Ghanta",
-  headline: "Digital Marketing & Growth Strategist",
-  subHeadline: "Performance Marketing · Digital Product Development · Business Analysis",
+  brandMark: "VVG.",
+  headline: "I grow brands and build digital products.",
   summary:
-    "I help brands grow through performance marketing, creative content and technology. I've worked with 30+ clients, managed 15 brand accounts and led a multidisciplinary team of seven.",
-  credentials:
-    "MSc Information Technology (GPA 4.0/4.0) · Co-founder of Magni Digitech · Relocating to Edinburgh, UK on 20 December 2026 · Open to UK-wide opportunities.",
-  primaryCta: { label: "View Case Studies", href: "#case-studies" },
+    "I'm Venkata Vivek Ghanta, a digital marketer and co-founder of Magni Digitech. I combine performance marketing, creative strategy and technology to help businesses attract customers and grow.",
+  locationBadge: "Relocating to Edinburgh, UK · Open to UK-wide opportunities",
+  primaryCta: { label: "Explore My Work", href: "#case-studies" },
   secondaryCta: { label: "Let's Connect", href: "#contact" },
-  snapshot: [
-    { label: "Positioning", value: "Digital Marketing, Growth & Product Strategy" },
-    { label: "Education", value: "MSc Information Technology (GPA 4.0/4.0)" },
-    { label: "Leadership", value: "Co-founder & Digital Solutions Lead, Magni Digitech" },
-    { label: "UK Availability", value: "Edinburgh, UK · 20 Dec 2026 – 20 Dec 2028" },
+  focusPillars: [
+    { area: "Marketing & Growth", share: "60%", detail: "Paid media, creative strategy & organic reach" },
+    { area: "Digital Products & Tech", share: "25%", detail: "React, Next.js, APIs & cloud systems" },
+    { area: "Entrepreneurship", share: "15%", detail: "Client leadership & 7-person team delivery" },
   ],
 };
 
@@ -97,74 +102,53 @@ export const heroAchievements: HeroAchievement[] = [
     target: 6.17,
     decimals: 2,
     suffix: "M",
-    label: "Views in 90 days",
-    sublabel: "Organic public communications reach",
+    label: "Organic Views",
+    sublabel: "In 90 days (account-wide)",
   },
   {
     target: 523,
     decimals: 0,
     suffix: "",
-    label: "Campaign leads",
-    sublabel: "From INR 7,000 paid ad spend",
+    label: "Campaign Leads",
+    sublabel: "From ₹7,000 ad spend",
   },
   {
     target: 30,
     decimals: 0,
     suffix: "+",
-    label: "Clients served",
-    sublabel: "Delivered via Magni Digitech",
+    label: "Clients Served",
+    sublabel: "Across 15 brand accounts",
   },
   {
-    target: 15,
+    target: 7,
     decimals: 0,
     suffix: "",
-    label: "Brand accounts",
-    sublabel: "Active marketing & creative delivery",
+    label: "Team Members",
+    sublabel: "Multidisciplinary delivery",
   },
 ];
 
 export const aboutData = {
+  heading: "From technology to marketing to entrepreneurship.",
   paragraphs: [
-    "I am a digital marketing and technology professional with a Master's degree in Information Technology from the University of Cincinnati. My experience spans paid media, creative strategy, business requirements analysis, web application development and cloud resource optimisation.",
-    "As co-founder of Magni Digitech, I lead a multidisciplinary team delivering digital solutions across education, healthcare, property, hospitality and retail. I work directly with clients to understand their objectives, translate requirements into practical solutions and deliver measurable outcomes.",
+    "My journey started with technology. After completing my Master's in Information Technology at the University of Cincinnati, I began freelancing and working directly with businesses on their digital presence.",
+    "In 2024, I co-founded Magni Digitech, where I've worked with more than 30 clients and led a seven-member team across marketing, creative production and web development.",
+    "What interests me most is understanding how businesses grow. Sometimes that means launching a performance marketing campaign. Sometimes it means creating better content, rebuilding a website or developing a product that solves an operational problem.",
+    "I'm now preparing for my next chapter in Edinburgh, bringing together my experience in marketing, technology and entrepreneurship.",
   ],
-  impactMetrics: [
-    {
-      value: "30+",
-      label: "Clients Served",
-      detail: "Delivered digital solutions through Magni Digitech across five sectors.",
-    },
-    {
-      value: "15",
-      label: "Brand Accounts",
-      detail: "Ongoing marketing delivery, creative calendars and campaign optimisation.",
-    },
-    {
-      value: "7",
-      label: "Team Members",
-      detail: "Cross-functional team including freelancers coordinated across projects.",
-    },
-    {
-      value: "6.17M",
-      label: "Social Views (90 Days)",
-      detail: "Account-wide public communications content performance.",
-    },
-    {
-      value: "523",
-      label: "Event Leads",
-      detail: "Generated from INR 7,000 advertising spend (~INR 13.38/lead).",
-    },
-    {
-      value: "60%",
-      label: "SQL Cost Reduction",
-      detail: "Contributed via REST API automation and load balancing on Azure.",
-    },
-  ] satisfies ImpactMetric[],
+  timeline: [
+    { period: "2017–2021", milestone: "Engineering & Entrepreneurship Cell leadership" },
+    { period: "2021–2023", milestone: "MSc Information Technology, University of Cincinnati, USA" },
+    { period: "2023", milestone: "Independent freelance marketing & web projects" },
+    { period: "2024", milestone: "Co-founded Magni Digitech Private Limited" },
+    { period: "2025–2026", milestone: "Expanded marketing & digital product delivery across 15 brands" },
+    { period: "Dec 2026", milestone: "Edinburgh, UK — Next chapter" },
+  ] satisfies TimelineMilestone[],
 };
 
-export const caseStudies: CaseStudy[] = [
+export const marketingCaseStudies: CaseStudy[] = [
   {
-    title: "Public communications — Social content performance",
+    title: "How we generated 6.17 million organic views in 90 days",
     category: "Creative & Social Strategy",
     background:
       "Public figure communications account requiring consistent, high-engagement short-form video and organic content delivery.",
@@ -176,63 +160,55 @@ export const caseStudies: CaseStudy[] = [
       "Led social content delivery, creative direction, copywriting and short-form video coordination.",
     tools: ["Short-form Video", "Content Strategy", "Copywriting", "Adobe Premiere Pro"],
     results:
-      "6,172,623 views, approximately 290,000 interactions and 60,000 profile visits over 90 days (~50,000 views per reel; 25,059 account followers).",
+      "6,172,623 views, ~290,000 interactions and ~60,000 profile visits over 90 days (~50,000 views per reel; 25,059 account followers).",
     metrics: [
-      { label: "90-Day Views", value: "6.17M" },
-      { label: "Interactions", value: "~290K" },
-      { label: "Profile Visits", value: "~60K" },
-      { label: "Avg. Reel Views", value: "~50K" },
+      { label: "Total Views", value: "6,172,623" },
+      { label: "Interactions", value: "~290,000" },
+      { label: "Profile Visits", value: "~60,000" },
+      { label: "Avg. Reel Views", value: "~50,000" },
+      { label: "Account Followers", value: "25,059" },
     ],
     takeaway:
       "Consistent short-form editorial cadence and clear messaging drove compound organic reach without paid media boost.",
     note: "Account-wide organic metrics over 90 days (not paid advertising results or follower growth figures).",
   },
   {
-    title: "Study-abroad event — Paid lead generation",
+    title: "How I generated 523 leads with a ₹7,000 advertising budget",
     category: "Performance Marketing",
     background:
       "Education-sector recruitment event targeting prospective study-abroad attendees.",
     challenge:
-      "Generate prospective attendee leads within a strict INR 7,000 advertising budget.",
+      "Generate prospective attendee leads within a strict ₹7,000 advertising budget.",
     strategy:
       "Focused paid campaign targeting high-intent prospective students with clear event value propositions and streamlined lead capture.",
     contribution:
       "Planned, launched and optimised the paid digital campaign end-to-end.",
     tools: ["Meta Ads Manager", "Google Ads", "Lead Generation", "Campaign Reporting"],
     results:
-      "523 leads generated from INR 7,000 advertising spend (~INR 13.38 per lead).",
+      "523 leads generated from ₹7,000 advertising spend (~₹13.38 per lead).",
     metrics: [
-      { label: "Leads Captured", value: "523" },
-      { label: "Ad Spend", value: "INR 7,000" },
-      { label: "Cost Per Lead", value: "~INR 13.38" },
+      { label: "Advertising Spend", value: "₹7,000" },
+      { label: "Leads Generated", value: "523" },
+      { label: "Cost Per Lead", value: "~₹13.38" },
     ],
     takeaway:
       "Tight audience segmentation and disciplined budget pacing kept cost-per-lead low under a constrained budget.",
     note: "Metrics reflect captured campaign leads; attendance and downstream customer conversion are not implied.",
   },
-  {
-    title: "Cloud resource optimisation — University of Cincinnati",
-    category: "Business Analysis & Cloud",
-    background:
-      "Multi-user academic cloud environment at the University of Cincinnati, School of IT.",
-    challenge:
-      "High Azure SQL pool usage costs and excessive cloud resource consumption across shared student and faculty workloads.",
-    strategy:
-      "Analysed usage requirements, introduced automated REST API scaling scripts and balanced workloads across virtual machines and SQL pools.",
-    contribution:
-      "Developed REST API automation script templates, implemented load balancing, and monitored VMs, storage, networking and security.",
-    tools: ["Microsoft Azure", "REST APIs", "PowerShell", "SQL"],
-    results:
-      "Contributed to a 60% reduction in SQL pool usage costs, 50% reduction in excessive resource consumption, and 40% improvement in resource utilisation efficiency.",
-    metrics: [
-      { label: "SQL Cost Reduction", value: "60%" },
-      { label: "Excess Usage Cut", value: "50%" },
-      { label: "Utilisation Gain", value: "40%" },
-    ],
-    takeaway:
-      "Combining requirements analysis with lightweight API automation delivers immediate, measurable infrastructure savings.",
-  },
 ];
+
+export const cloudCaseStudy = {
+  title: "University of Cincinnati — Azure Cloud Resource Optimisation",
+  category: "Technology & Business Analysis",
+  contribution:
+    "Developed REST API automation script templates, load balancing, resource monitoring and requirements analysis.",
+  results: [
+    { label: "SQL Pool Cost Reduction", value: "60%" },
+    { label: "Excess Usage Cut", value: "50%" },
+    { label: "Utilisation Improvement", value: "40%" },
+  ],
+  tools: ["Microsoft Azure", "REST APIs", "PowerShell", "SQL"],
+};
 
 export const experienceItems: ExperienceItem[] = [
   {
@@ -278,22 +254,26 @@ export const experienceItems: ExperienceItem[] = [
   },
 ];
 
-export const technicalProjects: ProjectItem[] = [
+export const allProjects: ProjectItem[] = [
   {
     name: "EaseLand",
-    subtitle: "Property search and lead management",
+    subtitle: "Property search & lead management",
     kind: "application",
-    description:
-      "Built property listing filters, interactive maps with clustered markers and CRM enquiry and follow-up workflows. Repository includes tests for map and CRM flows.",
+    categoryTag: "Digital Products",
+    problem: "Property discovery and enquiry follow-up required unified map search and CRM tracking.",
+    contribution:
+      "Built property listing filters, interactive clustered maps, and CRM enquiry workflows with tests.",
     stack: ["React", "JavaScript", "Vite", "Leaflet", "Express", "Firebase", "PostgreSQL"],
     website: "https://easeland.in",
   },
   {
     name: "RestoBird",
-    subtitle: "Restaurant operations platform",
+    subtitle: "Restaurant operations SaaS",
     kind: "application",
-    description:
-      "Built multi-tenant dashboards and operational workflows for purchase orders, stock counts, recipe costing, staff scheduling and attendance. Repository includes migrations and workflow tests.",
+    categoryTag: "Digital Products",
+    problem: "Multi-outlet restaurants needed consolidated stock, recipe costing, and staff scheduling.",
+    contribution:
+      "Built multi-tenant dashboards, purchase order workflows, attendance tracking, and database migrations.",
     stack: ["Next.js", "React", "TypeScript", "Prisma", "PostgreSQL", "Docker Compose"],
     website: "https://restobird.com",
   },
@@ -301,15 +281,19 @@ export const technicalProjects: ProjectItem[] = [
     name: "Plot Mapper",
     subtitle: "Interactive property availability",
     kind: "application",
-    description:
-      "Built an SVG-based plot selection interface with area and price filters and API-backed availability.",
+    categoryTag: "Digital Products",
+    problem: "Buyers needed an intuitive visual way to inspect plot dimensions, pricing, and live availability.",
+    contribution:
+      "Built an interactive SVG plot selection interface with area/price filters and API-backed status.",
     stack: ["React", "Next.js", "TypeScript", "SVG", "Prisma", "PostgreSQL"],
   },
   {
     name: "Walkie Talkie",
-    subtitle: "Real-time push-to-talk application",
+    subtitle: "Real-time push-to-talk app",
     kind: "application",
-    description:
+    categoryTag: "Digital Products",
+    problem: "Teams needed low-latency voice channels accessible from both web and Android.",
+    contribution:
       "Built live channel updates and WebRTC audio; packaged the web client for Android with Capacitor.",
     stack: ["React", "TypeScript", "Vite", "Express", "WebSockets", "LiveKit", "Capacitor"],
   },
@@ -317,17 +301,18 @@ export const technicalProjects: ProjectItem[] = [
     name: "Education fair",
     subtitle: "Event check-in tool",
     kind: "application",
-    description: "Built event check-in and status-tracking workflows.",
+    categoryTag: "Education",
+    problem: "High-volume education fairs needed fast attendee check-in and real-time status tracking.",
+    contribution: "Built event check-in and status-tracking workflows.",
     stack: ["Next.js", "Supabase"],
   },
-];
-
-export const commercialWebsites: ProjectItem[] = [
   {
     name: "St. Ann’s College for Women",
     subtitle: "Higher Education",
     kind: "website",
-    description: "College website with editable CMS and database-backed enquiry workflow.",
+    categoryTag: "Education",
+    problem: "College needed an editable public portal with structured student enquiry handling.",
+    contribution: "Built the college website with an editable CMS and database-backed enquiry workflow.",
     stack: ["Next.js", "Sanity", "PostgreSQL"],
     website: "https://stannscollegeforwomen.ac.in/",
   },
@@ -335,21 +320,30 @@ export const commercialWebsites: ProjectItem[] = [
     name: "Chalapathi Institute of Pharmaceutical Sciences",
     subtitle: "Higher Education",
     kind: "website",
-    description: "Institutional website project.",
+    categoryTag: "Education",
+    problem: "Academic institution required a clear, accessible web presence for students and faculty.",
+    contribution: "Delivered the institutional website project.",
+    stack: ["Web Delivery"],
     website: "https://chalapathipharmacy.ac.in/",
   },
   {
     name: "My Kirana Store",
-    subtitle: "E-Commerce",
+    subtitle: "Canadian Grocery E-Commerce",
     kind: "website",
-    description: "Canadian grocery e-commerce platform.",
+    categoryTag: "E-commerce",
+    problem: "Specialty grocery retailer needed an online storefront for Canadian customers.",
+    contribution: "Built and delivered the Canadian grocery e-commerce platform.",
+    stack: ["E-Commerce", "Web Delivery"],
     website: "https://mykiranastore.ca/",
   },
   {
     name: "Bahubali Indian Cuisine",
-    subtitle: "Hospitality",
+    subtitle: "Hospitality (Canada)",
     kind: "website",
-    description: "Restaurant website and digital solutions.",
+    categoryTag: "Websites",
+    problem: "Restaurant brand needed a modern digital presence and local customer discovery.",
+    contribution: "Delivered restaurant website and digital solutions.",
+    stack: ["Web Delivery", "Digital Solutions"],
     website: "https://bahubali.ca/",
   },
 ];
@@ -467,19 +461,52 @@ export const leadershipData = {
     "Led 15 volunteers, coordinated entrepreneurship workshops, competitions and startup/fundraising events, and engaged mentors and industry stakeholders. Received two best presentation awards for technical studies and project proposals.",
 };
 
+export const vvgNotes: NoteTopic[] = [
+  {
+    title: "How I generated 523 leads with ₹7,000",
+    tag: "Paid Media",
+    status: "Upcoming note",
+  },
+  {
+    title: "Behind a 6 million-view social media campaign",
+    tag: "Content Strategy",
+    status: "Upcoming note",
+  },
+  {
+    title: "What managing 15 brand accounts taught me",
+    tag: "Agency Delivery",
+    status: "Upcoming note",
+  },
+  {
+    title: "Why I started building digital products as a marketer",
+    tag: "Product & Growth",
+    status: "Upcoming note",
+  },
+  {
+    title: "Building a restaurant management platform from scratch",
+    tag: "SaaS Engineering",
+    status: "Upcoming note",
+  },
+  {
+    title: "My journey from the USA to India to the UK",
+    tag: "Personal",
+    status: "Upcoming note",
+  },
+];
+
 export const contactData = {
+  heading: "Let's work together.",
   intro:
-    "Interested in opportunities in digital marketing, performance marketing, digital product development, business analysis and digital project delivery across the UK.",
+    "I'm exploring opportunities in digital marketing, paid media and growth marketing with ambitious teams across the UK.",
   email: "ghantavenkatavivek@gmail.com",
   linkedin: "https://www.linkedin.com/in/ghantavenkatavivek/",
   github: "https://github.com/magnidigitech",
   company: "https://magnidigitech.com",
-  location: "Edinburgh, UK from 20 December 2026.",
-  rightToWork: "20 December 2026 – 20 December 2028.",
-  ukAvailability: [
-    "Relocating to Edinburgh, UK on 20 December 2026.",
-    "UK work permission from 20 December 2026 to 20 December 2028.",
-    "Open to full-time, hybrid and remote opportunities.",
-    "Open to relocation across the UK.",
+  ukDetails: [
+    { label: "Location", value: "Relocating to Edinburgh, Scotland." },
+    { label: "Availability", value: "From 20 December 2026." },
+    { label: "UK work permission", value: "Valid 20 December 2026 – 20 December 2028." },
+    { label: "Work preference", value: "Full-time, hybrid or remote." },
+    { label: "Mobility", value: "Open to relocation across the UK." },
   ],
 };

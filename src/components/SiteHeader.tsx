@@ -84,15 +84,14 @@ export function SiteHeader() {
       <div ref={innerRef} className="header-inner">
         <a
           href="#home"
-          className="inline-flex items-center gap-3 text-sm font-semibold tracking-tight text-[#0e1116] no-underline"
+          className="font-display inline-flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-[#202020] no-underline"
         >
-          <span
-            aria-hidden="true"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0e1116] font-serif text-sm italic font-medium text-[#f8f7f4]"
-          >
-            V
+          <span>
+            VVG<span className="text-[#2455ff]">.</span>
           </span>
-          <span className="tracking-tight">Venkata Vivek Ghanta</span>
+          <span className="hidden text-xs font-medium text-[#616161] sm:inline">
+            Venkata Vivek Ghanta
+          </span>
         </a>
 
         <nav className="site-nav" aria-label="Primary">

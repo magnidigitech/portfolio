@@ -41,7 +41,7 @@ export function BridgesDataCharts() {
       <div className="editorial-card p-6 sm:p-8">
         <div className="flex flex-col gap-4 border-b border-[#e8e7e3] pb-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#2455ff]">
+            <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#1e3a5f]">
               Supporting Evidence · Interactive Breakdown
             </p>
             <h3 className="font-display mt-1 text-xl font-bold text-[#202020]">
@@ -115,16 +115,16 @@ export function BridgesDataCharts() {
                         style={{ height: `${heightPct}%` }}
                         className={`w-full rounded-t-lg transition-all duration-300 ${
                           isSelected
-                            ? "bg-[#2455ff]"
+                            ? "bg-[#1e3a5f]"
                             : isPostLaunch
-                              ? "bg-[#202020] group-hover:bg-[#2455ff]/80"
+                              ? "bg-[#202020] group-hover:bg-[#1e3a5f]/80"
                               : "bg-[#d0cec7] group-hover:bg-[#616161]"
                         }`}
                       />
                     </div>
                     <span
                       className={`font-mono text-xs font-semibold ${
-                        isSelected ? "text-[#2455ff]" : "text-[#404040]"
+                        isSelected ? "text-[#1e3a5f]" : "text-[#404040]"
                       }`}
                     >
                       {record.year}
@@ -148,7 +148,7 @@ export function BridgesDataCharts() {
               {(view === "square"
                 ? selectedRecord.yoyGrowth
                 : selectedRecord.wixYoY) && (
-                <span className="rounded-full bg-[#eef2ff] px-2.5 py-0.5 font-mono text-xs font-semibold text-[#2455ff]">
+                <span className="rounded-full bg-[#edf2f7] px-2.5 py-0.5 font-mono text-xs font-semibold text-[#1e3a5f]">
                   {view === "square"
                     ? selectedRecord.yoyGrowth
                     : selectedRecord.wixYoY}{" "}
@@ -180,7 +180,7 @@ export function BridgesDataCharts() {
                 <>
                   <div className="flex justify-between gap-2 border-t border-[#e8e7e3] pt-2.5">
                     <dt className="text-[#616161]">Wix Online Sales</dt>
-                    <dd className="font-mono font-semibold text-[#2455ff]">
+                    <dd className="font-mono font-semibold text-[#1e3a5f]">
                       {currencyFmt.format(selectedRecord.wixOnlineSales)}
                     </dd>
                   </div>
@@ -250,7 +250,7 @@ export function BridgesDataCharts() {
                   </td>
                   <td className="py-3.5 pr-4 font-mono text-xs">
                     {row.yoyGrowth ? (
-                      <span className="rounded-full bg-[#eef2ff] px-2 py-0.5 font-semibold text-[#2455ff]">
+                      <span className="rounded-full bg-[#edf2f7] px-2 py-0.5 font-semibold text-[#1e3a5f]">
                         {row.yoyGrowth}
                       </span>
                     ) : (

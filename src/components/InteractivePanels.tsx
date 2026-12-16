@@ -20,12 +20,12 @@ export function HeroPillarDossier() {
       >
         <div className="flex items-center justify-between border-b border-white/10 pb-4">
           <span className="font-display text-lg font-extrabold tracking-tight text-[#f6f5f1]">
-            VVG<span className="text-[#2455ff]">.</span>
+            VVG<span className="text-[#1e3a5f]">.</span>
           </span>
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-0.5 font-mono text-[11px] font-medium text-[#e8e7e3]">
             <span
               aria-hidden="true"
-              className="h-1.5 w-1.5 rounded-full bg-[#2455ff]"
+              className="h-1.5 w-1.5 rounded-full bg-[#1e3a5f]"
             />
             Digital Marketer · Builder
           </span>
@@ -45,7 +45,7 @@ export function HeroPillarDossier() {
                 <span className="font-display text-sm font-semibold text-[#f6f5f1]">
                   {pillar.area}
                 </span>
-                <span className="font-stats text-lg font-bold text-[#7ca0ff]">
+                <span className="font-stats text-lg font-bold text-[#93b4d8]">
                   {pillar.share}
                 </span>
               </div>
@@ -120,7 +120,7 @@ export function SkillsExplorer() {
         {visibleGroups.map((group) => (
           <div key={group.category} className="editorial-card p-6 sm:p-7">
             <div className="flex items-center gap-2.5 border-b border-[#e8e7e3] pb-3.5">
-              <Layers className="h-4 w-4 text-[#2455ff]" aria-hidden="true" />
+              <Layers className="h-4 w-4 text-[#1e3a5f]" aria-hidden="true" />
               <h3 className="font-display text-base font-bold text-[#202020]">
                 {group.category}
               </h3>
@@ -130,7 +130,7 @@ export function SkillsExplorer() {
               {group.items.map((skill) => (
                 <li
                   key={skill}
-                  className="rounded-lg border border-[#e8e7e3] bg-[#f6f5f1] px-3 py-1 text-xs font-medium text-[#404040] transition-colors hover:border-[#2455ff] hover:text-[#2455ff]"
+                  className="rounded-lg border border-[#e8e7e3] bg-[#f6f5f1] px-3 py-1 text-xs font-medium text-[#404040] transition-colors hover:border-[#1e3a5f] hover:text-[#1e3a5f]"
                 >
                   {skill}
                 </li>

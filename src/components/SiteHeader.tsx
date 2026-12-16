@@ -87,7 +87,7 @@ export function SiteHeader({ isSubpage = false }: { isSubpage?: boolean }) {
           className="font-display inline-flex items-center gap-2.5 text-xl font-extrabold tracking-tight text-[#202020] no-underline"
         >
           <span>
-            VVG<span className="text-[#2455ff]">.</span>
+            VVG<span className="text-[#1e3a5f]">.</span>
           </span>
           <span className="hidden text-xs font-medium text-[#616161] sm:inline">
             Venkata Vivek Ghanta

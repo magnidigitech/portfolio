@@ -78,7 +78,7 @@ export function ProjectsShowcase() {
                     <span className="font-mono text-[11px] font-semibold text-[#616161]">
                       0{index + 1}
                     </span>
-                    <span className="rounded-full bg-[#eef2ff] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#2455ff]">
+                    <span className="rounded-full bg-[#edf2f7] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#1e3a5f]">
                       {project.categoryTag}
                     </span>
                   </div>
@@ -96,7 +96,7 @@ export function ProjectsShowcase() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Visit ${project.name} live website`}
-                    className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#e8e7e3] bg-[#f6f5f1] text-[#202020] transition-colors hover:border-[#2455ff] hover:text-[#2455ff]"
+                    className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#e8e7e3] bg-[#f6f5f1] text-[#202020] transition-colors hover:border-[#1e3a5f] hover:text-[#1e3a5f]"
                   >
                     <ExternalLink className="h-4 w-4" aria-hidden="true" />
                   </a>
@@ -141,7 +141,7 @@ export function ProjectsShowcase() {
                   href={project.website}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#2455ff] no-underline hover:underline"
+                  className="mt-4 inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#1e3a5f] no-underline hover:underline"
                 >
                   <Globe className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Live Website</span>

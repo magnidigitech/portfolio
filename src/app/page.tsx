@@ -52,7 +52,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 pb-16 pt-14 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
             <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
               <div className="lg:col-span-7">
-                <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#c7d4ff] bg-[#eef2ff] px-3.5 py-1 font-mono text-[11px] font-medium text-[#2455ff]">
+                <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#c5d3e3] bg-[#edf2f7] px-3.5 py-1 font-mono text-[11px] font-medium text-[#1e3a5f]">
                   <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>{heroData.locationBadge}</span>
                 </p>
@@ -68,7 +68,7 @@ export default function PortfolioPage() {
                 <div className="mt-8 flex flex-wrap items-center gap-3.5">
                   <a
                     href={heroData.primaryCta.href}
-                    className="group inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#2455ff] px-7 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#1a43d6]"
+                    className="group inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#1e3a5f] px-7 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#142847]"
                   >
                     <span>{heroData.primaryCta.label}</span>
                     <ArrowRight
@@ -94,7 +94,7 @@ export default function PortfolioPage() {
                     className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#d0cec7] bg-white px-3.5 py-1.5 font-mono text-xs font-medium text-[#202020] no-underline transition-colors hover:border-[#202020]"
                   >
                     <span>LinkedIn</span>
-                    <ArrowUpRight className="h-3.5 w-3.5 text-[#2455ff]" aria-hidden="true" />
+                    <ArrowUpRight className="h-3.5 w-3.5 text-[#1e3a5f]" aria-hidden="true" />
                   </a>
                   <a
                     href={contactData.github}
@@ -103,7 +103,7 @@ export default function PortfolioPage() {
                     className="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#d0cec7] bg-white px-3.5 py-1.5 font-mono text-xs font-medium text-[#202020] no-underline transition-colors hover:border-[#202020]"
                   >
                     <span>GitHub</span>
-                    <ArrowUpRight className="h-3.5 w-3.5 text-[#2455ff]" aria-hidden="true" />
+                    <ArrowUpRight className="h-3.5 w-3.5 text-[#1e3a5f]" aria-hidden="true" />
                   </a>
                   <CopyEmailButton email={contactData.email} />
                 </div>
@@ -125,7 +125,7 @@ export default function PortfolioPage() {
                       suffix={item.suffix}
                     />
                   </p>
-                  <p className="mt-1.5 text-sm font-semibold text-[#2455ff]">
+                  <p className="mt-1.5 text-sm font-semibold text-[#1e3a5f]">
                     {item.label}
                   </p>
                   <p className="mt-1 text-xs text-[#616161]">{item.sublabel}</p>
@@ -144,7 +144,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#1e3a5f]">
                   01 / CASE STUDIES
                 </span>
                 <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
@@ -167,7 +167,7 @@ export default function PortfolioPage() {
                         <span className="font-mono text-xs font-semibold text-[#616161]">
                           0{index + 1}
                         </span>
-                        <span className="inline-flex items-center rounded-full border border-[#c7d4ff] bg-[#eef2ff] px-3 py-0.5 font-mono text-[11px] font-medium text-[#2455ff]">
+                        <span className="inline-flex items-center rounded-full border border-[#c5d3e3] bg-[#edf2f7] px-3 py-0.5 font-mono text-[11px] font-medium text-[#1e3a5f]">
                           {study.category}
                         </span>
                       </div>
@@ -240,7 +240,7 @@ export default function PortfolioPage() {
                         <div className="mt-5">
                           <Link
                             href={study.href}
-                            className="inline-flex min-h-10 items-center gap-2 rounded-full bg-[#2455ff] px-5 py-2 text-xs font-semibold text-white no-underline transition-colors hover:bg-[#1a43d6]"
+                            className="inline-flex min-h-10 items-center gap-2 rounded-full bg-[#1e3a5f] px-5 py-2 text-xs font-semibold text-white no-underline transition-colors hover:bg-[#142847]"
                           >
                             <span>Read Full Case Study &amp; Evidence</span>
                             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -280,7 +280,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#1e3a5f]">
                   02 / MY STORY
                 </span>
                 <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
@@ -309,9 +309,9 @@ export default function PortfolioPage() {
                       <li key={item.period} className="relative">
                         <span
                           aria-hidden="true"
-                          className="absolute -left-[1.55rem] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-[#2455ff] bg-white"
+                          className="absolute -left-[1.55rem] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-[#1e3a5f] bg-white"
                         />
-                        <p className="font-mono text-xs font-semibold text-[#2455ff]">
+                        <p className="font-mono text-xs font-semibold text-[#1e3a5f]">
                           {item.period}
                         </p>
                         <p className="mt-0.5 text-sm font-medium text-[#202020]">
@@ -335,7 +335,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#1e3a5f]">
                   03 / DIGITAL PRODUCTS &amp; WEBSITES
                 </span>
                 <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
@@ -352,7 +352,7 @@ export default function PortfolioPage() {
                   rel="noopener noreferrer"
                   className="inline-flex min-h-10 items-center gap-2 self-start rounded-full border border-[#d0cec7] bg-white px-4 py-2 text-xs font-semibold text-[#202020] no-underline transition-colors hover:border-[#202020]"
                 >
-                  <Code2 className="h-4 w-4 text-[#2455ff]" aria-hidden="true" />
+                  <Code2 className="h-4 w-4 text-[#1e3a5f]" aria-hidden="true" />
                   <span>GitHub: magnidigitech</span>
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
@@ -366,8 +366,8 @@ export default function PortfolioPage() {
               <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-7">
                   <div className="flex items-center gap-2">
-                    <Cloud className="h-4 w-4 text-[#2455ff]" aria-hidden="true" />
-                    <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#2455ff]">
+                    <Cloud className="h-4 w-4 text-[#1e3a5f]" aria-hidden="true" />
+                    <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1e3a5f]">
                       {cloudCaseStudy.category}
                     </span>
                   </div>
@@ -418,7 +418,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#1e3a5f]">
                   04 / EXPERIENCE
                 </span>
                 <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
@@ -452,7 +452,7 @@ export default function PortfolioPage() {
                         <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#404040]">
                           <span className="inline-flex items-center gap-1.5 font-medium text-[#202020]">
                             <Briefcase
-                              className="h-4 w-4 text-[#2455ff]"
+                              className="h-4 w-4 text-[#1e3a5f]"
                               aria-hidden="true"
                             />
                             {item.company}
@@ -462,7 +462,7 @@ export default function PortfolioPage() {
                               href={item.website}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#2455ff] underline decoration-[#c7d4ff] underline-offset-4 hover:text-[#1a43d6]"
+                              className="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#1e3a5f] underline decoration-[#c5d3e3] underline-offset-4 hover:text-[#142847]"
                             >
                               <span>magnidigitech.com</span>
                               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -493,7 +493,7 @@ export default function PortfolioPage() {
                           <li key={bullet} className="flex gap-3">
                             <span
                               aria-hidden="true"
-                              className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#2455ff]"
+                              className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#1e3a5f]"
                             />
                             <span>{bullet}</span>
                           </li>
@@ -516,7 +516,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#1e3a5f]">
                   05 / SKILLS &amp; TOOLS
                 </span>
                 <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
@@ -539,7 +539,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#1e3a5f]">
                   06 / EDUCATION &amp; CREDENTIALS
                 </span>
                 <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
@@ -560,7 +560,7 @@ export default function PortfolioPage() {
                     className="scroll-3d-reveal editorial-card p-6"
                   >
                     <div className="flex items-start gap-3.5">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef2ff] text-[#2455ff]">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#edf2f7] text-[#1e3a5f]">
                         <GraduationCap className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <div>
@@ -574,7 +574,7 @@ export default function PortfolioPage() {
                           <span className="rounded-full bg-[#f6f5f1] px-2.5 py-0.5 text-[#404040]">
                             {edu.period}
                           </span>
-                          <span className="rounded-full bg-[#eef2ff] px-2.5 py-0.5 font-semibold text-[#2455ff]">
+                          <span className="rounded-full bg-[#edf2f7] px-2.5 py-0.5 font-semibold text-[#1e3a5f]">
                             {edu.grade}
                           </span>
                         </div>
@@ -589,7 +589,7 @@ export default function PortfolioPage() {
                   </h3>
                   <div className="scroll-3d-reveal editorial-card p-6">
                     <div className="flex items-start gap-3.5">
-                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef2ff] text-[#2455ff]">
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#edf2f7] text-[#1e3a5f]">
                         <Award className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <div>
@@ -620,7 +620,7 @@ export default function PortfolioPage() {
                         className="flex items-start gap-3 py-4 first:pt-0 last:pb-0"
                       >
                         <ShieldCheck
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#2455ff]"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[#1e3a5f]"
                           aria-hidden="true"
                         />
                         <span className="text-sm font-medium text-[#202020]">
@@ -644,7 +644,7 @@ export default function PortfolioPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-20 sm:py-24">
             <div className="scroll-3d-reveal mb-10">
               <div className="flex items-center gap-4">
-                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#2455ff]">
+                <span className="font-mono text-xs font-semibold tracking-[0.16em] text-[#1e3a5f]">
                   07 / VVG NOTES
                 </span>
                 <div className="scroll-rule h-px flex-1 bg-[#e8e7e3]" />
@@ -667,7 +667,7 @@ export default function PortfolioPage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span className="rounded-full bg-[#eef2ff] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#2455ff]">
+                      <span className="rounded-full bg-[#edf2f7] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#1e3a5f]">
                         {note.tag}
                       </span>
                       <span className="font-mono text-[10px] text-[#616161]">
@@ -703,7 +703,7 @@ export default function PortfolioPage() {
             >
               <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-7">
-                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#7ca0ff]">
+                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#93b4d8]">
                     08 / Contact
                   </p>
                   <h2 className="font-display mt-3 text-3xl font-bold tracking-tight text-[#f6f5f1] sm:text-4xl lg:text-5xl">
@@ -716,7 +716,7 @@ export default function PortfolioPage() {
                   <div className="mt-8 flex flex-wrap gap-3.5">
                     <a
                       href={`mailto:${contactData.email}`}
-                      className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#2455ff] px-6 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#1a43d6]"
+                      className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#1e3a5f] px-6 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#142847]"
                     >
                       <Mail className="h-4 w-4" aria-hidden="true" />
                       <span>Email Me</span>
@@ -760,7 +760,7 @@ export default function PortfolioPage() {
         <div className="mx-auto flex max-w-[76rem] flex-col items-start justify-between gap-4 px-6 py-8 text-xs text-[#616161] sm:flex-row sm:items-center">
           <p>
             <span className="font-display font-bold text-[#202020]">
-              VVG<span className="text-[#2455ff]">.</span>
+              VVG<span className="text-[#1e3a5f]">.</span>
             </span>{" "}
             © 2026 Venkata Vivek Ghanta.
           </p>

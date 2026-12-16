@@ -39,7 +39,7 @@ export default function OpenGraphImage() {
             }}
           >
             <span>VVG</span>
-            <span style={{ color: "#2455FF" }}>.</span>
+            <span style={{ color: "#1e3a5f" }}>.</span>
           </div>
           <div
             style={{
@@ -91,19 +91,19 @@ export default function OpenGraphImage() {
           }}
         >
           <div style={{ display: "flex", gap: 8 }}>
-            <span style={{ fontWeight: 700, color: "#2455FF" }}>6.17M</span>
+            <span style={{ fontWeight: 700, color: "#1e3a5f" }}>6.17M</span>
             <span>Organic Views</span>
           </div>
           <div style={{ display: "flex", gap: 8 }}>
-            <span style={{ fontWeight: 700, color: "#2455FF" }}>523</span>
+            <span style={{ fontWeight: 700, color: "#1e3a5f" }}>523</span>
             <span>Campaign Leads</span>
           </div>
           <div style={{ display: "flex", gap: 8 }}>
-            <span style={{ fontWeight: 700, color: "#2455FF" }}>30+</span>
+            <span style={{ fontWeight: 700, color: "#1e3a5f" }}>30+</span>
             <span>Clients</span>
           </div>
           <div style={{ display: "flex", gap: 8 }}>
-            <span style={{ fontWeight: 700, color: "#2455FF" }}>7</span>
+            <span style={{ fontWeight: 700, color: "#1e3a5f" }}>7</span>
             <span>Team Members</span>
           </div>
         </div>

@@ -86,7 +86,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${inter.variable} ${ibmPlexMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col selection:bg-[#2455FF]/15 selection:text-[#202020]">
+      <body className="min-h-full flex flex-col selection:bg-[#1e3a5f]/15 selection:text-[#202020]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}

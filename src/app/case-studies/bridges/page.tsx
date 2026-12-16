@@ -67,7 +67,7 @@ export default function BridgesCaseStudyPage() {
             </Link>
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#c7d4ff] bg-[#eef2ff] px-3 py-1 font-mono text-[11px] font-semibold text-[#2455ff]">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#c5d3e3] bg-[#edf2f7] px-3 py-1 font-mono text-[11px] font-semibold text-[#1e3a5f]">
                 <TrendingUp className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{bridgesCaseStudyData.category}</span>
               </span>
@@ -91,7 +91,7 @@ export default function BridgesCaseStudyPage() {
                   <p className="font-stats text-3xl font-bold tracking-tight text-[#202020] sm:text-4xl">
                     {m.value}
                   </p>
-                  <p className="mt-1.5 text-sm font-semibold text-[#2455ff]">
+                  <p className="mt-1.5 text-sm font-semibold text-[#1e3a5f]">
                     {m.label}
                   </p>
                   <p className="mt-1 text-xs text-[#616161]">{m.detail}</p>
@@ -113,7 +113,7 @@ export default function BridgesCaseStudyPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-16 sm:py-20">
             <div className="grid gap-10 lg:grid-cols-12">
               <div className="lg:col-span-5">
-                <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#2455ff]">
+                <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#1e3a5f]">
                   01 / Situation &amp; Execution
                 </p>
                 <h2 className="font-display mt-3 text-2xl font-bold text-[#202020] sm:text-3xl">
@@ -134,7 +134,7 @@ export default function BridgesCaseStudyPage() {
                       {item.points.map((pt) => (
                         <li key={pt} className="flex items-start gap-2.5">
                           <CheckCircle2
-                            className="mt-0.5 h-4 w-4 shrink-0 text-[#2455ff]"
+                            className="mt-0.5 h-4 w-4 shrink-0 text-[#1e3a5f]"
                             aria-hidden="true"
                           />
                           <span>{pt}</span>
@@ -151,7 +151,7 @@ export default function BridgesCaseStudyPage() {
         {/* Growth Phases & Success Factors */}
         <section className="border-b border-[#e8e7e3] bg-white">
           <div className="mx-auto max-w-[76rem] px-6 py-16 sm:py-20">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#2455ff]">
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#1e3a5f]">
               02 / Analysis &amp; Growth Phases
             </p>
             <h2 className="font-display mt-3 text-2xl font-bold text-[#202020] sm:text-3xl">
@@ -161,7 +161,7 @@ export default function BridgesCaseStudyPage() {
             <div className="mt-8 grid gap-6 md:grid-cols-3">
               {bridgesCaseStudyData.growthPhases.map((phase) => (
                 <div key={phase.phase} className="editorial-card p-6">
-                  <span className="font-mono text-xs font-semibold text-[#2455ff]">
+                  <span className="font-mono text-xs font-semibold text-[#1e3a5f]">
                     {phase.period}
                   </span>
                   <h3 className="font-display mt-2 text-lg font-bold text-[#202020]">
@@ -201,7 +201,7 @@ export default function BridgesCaseStudyPage() {
         <section className="bg-[#f6f5f1]">
           <div className="mx-auto max-w-[76rem] px-6 py-16 sm:py-20">
             <div className="editorial-card-dark p-8 sm:p-12">
-              <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#7ca0ff]">
+              <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#93b4d8]">
                 Key Takeaway
               </p>
               <h2 className="font-display mt-3 text-2xl font-bold text-[#f6f5f1] sm:text-3xl">
@@ -214,7 +214,7 @@ export default function BridgesCaseStudyPage() {
               <div className="mt-8 flex flex-wrap gap-3.5">
                 <Link
                   href="/#case-studies"
-                  className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#2455ff] px-6 py-2.5 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#1a43d6]"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[#1e3a5f] px-6 py-2.5 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#142847]"
                 >
                   <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                   <span>All Case Studies</span>

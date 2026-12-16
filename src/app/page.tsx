@@ -47,9 +47,9 @@ export default function PortfolioPage() {
         <section
           id="home"
           tabIndex={-1}
-          className="perspective-stage relative border-b border-[#e8e7e3] bg-[#f6f5f1]"
+          className="perspective-stage relative flex min-h-[calc(100dvh-4rem)] items-center border-b border-[#e8e7e3] bg-[#f6f5f1]"
         >
-          <div className="mx-auto max-w-[76rem] px-6 pb-16 pt-14 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
+          <div className="mx-auto w-full max-w-[76rem] px-6 py-12 sm:py-16">
             <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12">
               <div className="lg:col-span-7">
                 <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#c5d3e3] bg-[#edf2f7] px-3.5 py-1 font-mono text-[11px] font-medium text-[#1e3a5f]">

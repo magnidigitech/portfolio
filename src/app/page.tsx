@@ -14,7 +14,6 @@ import {
 } from "lucide-react";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
-import { InteractiveLab } from "@/components/InteractiveLab";
 import {
   HeroPillarDossier,
   SkillsExplorer,
@@ -358,10 +357,6 @@ export default function PortfolioPage() {
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </a>
               </div>
-            </div>
-
-            <div className="scroll-3d-reveal mb-12">
-              <InteractiveLab />
             </div>
 
             <ProjectsShowcase />

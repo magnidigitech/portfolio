@@ -68,11 +68,9 @@ export function ProjectsShowcase() {
             className="flex flex-col justify-between p-6 sm:p-7"
           >
             <div>
-              {project.kind === "application" && (
-                <div className="mb-5">
-                  <ProjectSchematic name={project.name} />
-                </div>
-              )}
+              <div className="mb-5">
+                <ProjectSchematic name={project.name} />
+              </div>
 
               <div className="flex items-start justify-between gap-3">
                 <div>

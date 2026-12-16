@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -234,6 +235,18 @@ export default function PortfolioPage() {
                         <p className="mt-4 border-l-2 border-[#e8e7e3] pl-3 text-xs leading-relaxed text-[#616161]">
                           {study.note}
                         </p>
+                      )}
+
+                      {study.href && (
+                        <div className="mt-5">
+                          <Link
+                            href={study.href}
+                            className="inline-flex min-h-10 items-center gap-2 rounded-full bg-[#2455ff] px-5 py-2 text-xs font-semibold text-white no-underline transition-colors hover:bg-[#1a43d6]"
+                          >
+                            <span>Read Full Case Study &amp; Evidence</span>
+                            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          </Link>
+                        </div>
                       )}
                     </div>
 

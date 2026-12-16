@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { Menu } from "lucide-react";
 import { navigationItems } from "@/data/portfolio";
 
-export function SiteHeader() {
+export function SiteHeader({ isSubpage = false }: { isSubpage?: boolean }) {
   const headerRef = useRef<HTMLElement | null>(null);
   const innerRef = useRef<HTMLDivElement | null>(null);
   const menuRef = useRef<HTMLUListElement | null>(null);
@@ -116,7 +116,10 @@ export function SiteHeader() {
           >
             {navigationItems.map((item) => (
               <li key={item.id}>
-                <a href={item.href} onClick={handleLinkClick}>
+                <a
+                  href={isSubpage ? `/${item.href}` : item.href}
+                  onClick={handleLinkClick}
+                >
                   {item.label}
                 </a>
               </li>

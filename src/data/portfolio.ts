@@ -149,19 +149,19 @@ export const aboutData = {
 
 export const marketingCaseStudies: CaseStudy[] = [
   {
-    title: "How we scaled Bridges to $800K+ annual sales via digital marketing & online ordering",
+    title: "Scaling Bridges from $212K to $800K+ annual sales via digital marketing & online ordering",
     category: "Digital Marketing & Online Ordering",
     background:
-      "Restaurant business with modest pre-intervention gross sales ($34,140 in 2018; $39,468 in 2020; $212,190 in 2021).",
+      "Restaurant operating at $212,190 in 2021 gross sales without a structured digital acquisition funnel or dedicated takeout channel.",
     challenge:
-      "Unlock scalable revenue beyond in-person dining by expanding customer acquisition and increasing average ticket size.",
+      "Break past dine-in capacity limits by attracting new local customers and increasing average order value.",
     strategy:
-      "Dual-pronged approach launched January 2022: targeted digital marketing for customer acquisition and retention, paired with a dedicated Wix online ordering platform.",
+      "Paired targeted digital marketing (launched January 2022) with a conversion-focused Wix online ordering storefront.",
     contribution:
-      "Led digital marketing execution, conversion-focused customer journey optimisation, and online ordering integration.",
+      "Led digital campaign execution, conversion optimisation, and online ordering integration.",
     tools: ["Digital Marketing", "Wix Restaurant Orders", "Square POS Analytics", "Conversion Optimisation"],
     results:
-      "Gross sales surged +186% to $606,293 in 2022, +30% to $785,490 in 2023, and $800,026 in 2024; online ordering reached $195.4K across 4,959 orders in 2024.",
+      "Gross sales surged +186% to $606,293 in 2022, +30% to $785,490 in 2023, and $800,026 in 2024; online ordering reached $195.4K across 4,959 orders.",
     metrics: [
       { label: "2024 Gross Sales", value: "$800,026" },
       { label: "2022 YoY Growth", value: "+186%" },
@@ -169,8 +169,8 @@ export const marketingCaseStudies: CaseStudy[] = [
       { label: "2024 Customer Tips", value: "$94,197" },
     ],
     takeaway:
-      "Combining targeted digital acquisition with friction-free online ordering multiplied both customer volume and average order value.",
-    note: "Verified from Square Dashboard Sales Summaries (2018–2024) and Wix Restaurant Sales Overviews (2021–2025 YTD).",
+      "Aligning paid/organic acquisition with a frictionless ordering product scales both customer volume and order value.",
+    note: "Verified via Square Dashboard Sales Summaries (2018–2024) and Wix Restaurant Sales Overviews (2021–2025 YTD).",
     href: "/case-studies/bridges",
   },
   {

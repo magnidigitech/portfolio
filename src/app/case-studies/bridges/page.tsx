@@ -114,10 +114,10 @@ export default function BridgesCaseStudyPage() {
             <div className="grid gap-10 lg:grid-cols-12">
               <div className="lg:col-span-5">
                 <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#2455ff]">
-                  01 / Background
+                  01 / Situation &amp; Execution
                 </p>
                 <h2 className="font-display mt-3 text-2xl font-bold text-[#202020] sm:text-3xl">
-                  From modest baseline to scalable revenue
+                  Turning dine-in demand into multi-channel scale
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-[#404040]">
                   {bridgesCaseStudyData.background}
@@ -202,10 +202,10 @@ export default function BridgesCaseStudyPage() {
           <div className="mx-auto max-w-[76rem] px-6 py-16 sm:py-20">
             <div className="editorial-card-dark p-8 sm:p-12">
               <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[#7ca0ff]">
-                Conclusion
+                Key Takeaway
               </p>
               <h2 className="font-display mt-3 text-2xl font-bold text-[#f6f5f1] sm:text-3xl">
-                Sustainable multi-channel revenue growth
+                Acquisition works best when paired with conversion infrastructure
               </h2>
               <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#d4d4d4]">
                 {bridgesCaseStudyData.conclusion}

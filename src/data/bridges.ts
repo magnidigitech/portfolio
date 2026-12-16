@@ -13,73 +13,73 @@ export interface BridgesYearRecord {
 
 export const bridgesCaseStudyData = {
   slug: "/case-studies/bridges",
-  title: "How a dual digital marketing & online ordering strategy scaled Bridges to $800K+ annual sales",
-  shortTitle: "Bridges — Scaling Annual Gross Sales from $212K to $800K+",
+  title:
+    "Scaling Bridges from $212K to $800K+ annual sales via digital acquisition & online ordering",
   category: "Digital Marketing & Online Ordering",
-  period: "January 2022 – 2024 (2018–2024 Financial Analysis)",
+  period: "Jan 2022 – Dec 2024 · Verified 2018–2025 POS & Web Data",
   executiveSummary:
-    "This case study examines the transformative impact of a dual-pronged approach implemented for Bridges: digital marketing initiatives (launched January 2022) coupled with an online ordering system. Financial data analysis from 2018 to 2024 demonstrates exceptional growth following these strategic interventions, with annual sales increasing nearly 3x in the first year alone and sustained growth thereafter.",
+    "In January 2022, I paired targeted digital marketing with a dedicated online ordering channel for Bridges. Within 12 months, annual gross sales nearly tripled (+186% to $606,293), scaling to $800,026 by 2024—backed by $195.4K in direct online orders and a 455% lift in gift card revenue.",
   background:
-    "Prior to our intervention, Bridges maintained modest annual gross sales ($34,140 in 2018; $39,468 in 2020; $212,190 in 2021). While 2021 showed natural growth, the business had not yet realized its full market potential or optimized its revenue streams.",
+    "Between 2018 and 2020, Bridges operated at a modest baseline ($34,140 in 2018; $39,468 in 2020) before reaching $212,190 in 2021. While dine-in demand was rising, the business lacked a structured digital acquisition funnel and a high-converting takeout channel to capture off-premise demand.",
   interventions: [
     {
-      title: "1. Digital Marketing Strategy (Launched January 2022)",
+      title: "1. Digital Acquisition & Retention (Jan 2022)",
       points: [
-        "Enhanced brand visibility across digital channels.",
-        "Implemented customer engagement and retention programs.",
-        "Utilized data-driven targeting to reach ideal customer segments.",
-        "Optimized the customer journey for conversions.",
+        "Expanded brand visibility across high-intent local digital channels.",
+        "Targeted core customer segments using performance data to refine reach.",
+        "Optimised landing and ordering journeys to reduce drop-off and lift conversion.",
+        "Built repeat-visit momentum through retention and gift card campaigns.",
       ],
     },
     {
-      title: "2. Online Ordering System (Wix Restaurant Orders)",
+      title: "2. Direct Online Ordering (Wix Restaurant Orders)",
       points: [
-        "Established a convenient to-go ordering platform.",
-        "Streamlined the ordering process for customers.",
-        "Implemented strategic upselling opportunities.",
-        "Created a new revenue stream independent of in-person dining.",
+        "Launched a fast, mobile-friendly to-go ordering storefront.",
+        "Highlighted high-margin and premium menu options to lift average ticket size.",
+        "Built natural cross-sell and upsell prompts into the checkout flow.",
+        "Created an off-premise revenue stream independent of dining-room capacity.",
       ],
     },
   ],
   growthPhases: [
     {
-      phase: "Explosive Growth",
+      phase: "Breakout Growth",
       period: "2021 – 2022",
       detail:
-        "Initial implementation of both digital marketing and online ordering drove a 186% surge in annual gross sales ($212,190 to $606,293) and a 111% increase in Wix online ordering ($51,914 to $109.7K).",
+        "Launching digital campaigns alongside direct online ordering drove a +186% surge in annual gross sales ($212,190 to $606,293) and +111% growth in Wix online revenue ($51,914 to $109.7K).",
     },
     {
-      phase: "Sustained Growth",
+      phase: "Channel Scaling",
       period: "2022 – 2023",
       detail:
-        "Refinement and optimization of both channels lifted gross sales by 30% to $785,490, while online ordering grew 46% to $159.8K across 4,537 orders.",
+        "Ongoing campaign optimisation and repeat ordering lifted gross sales another +30% to $785,490, while online ordering grew +46% to $159.8K across 4,537 orders.",
     },
     {
-      phase: "Stabilization",
+      phase: "Maturity & Retention",
       period: "2023 – 2024",
       detail:
-        "Market maturity with sustainable revenue levels at $800,026 in gross sales (+2%), $195.4K in online ordering (+22% across 4,959 orders), and $94,197 in customer tips.",
+        "Revenue consolidated at $800,026 (+2%), with online ordering reaching $195.4K (+22% across 4,959 orders), customer tips hitting $94,197, and gift cards climbing to $5,204.",
     },
   ],
   successFactors: [
     {
-      title: "Expanded Customer Base",
+      title: "Demand Generation Across Channels",
       description:
-        "The digital marketing campaign attracted new customers to both the physical location and the online ordering platform.",
+        "Digital campaigns brought new local customers into both the physical dining room and the online storefront, compounding reach year over year.",
     },
     {
-      title: "Increased Ticket Sizes",
+      title: "Higher Average Order Value",
       description:
-        "The online ordering system encouraged higher average order values through an intuitive interface highlighting premium options, cross-selling and upselling, and reduced ordering friction.",
+        "Removing in-person ordering friction and surfacing curated add-ons and premium dishes directly in the checkout flow lifted ticket sizes.",
     },
     {
-      title: "Revenue Stream Diversification",
+      title: "Revenue & Payment Resilience",
       description:
-        "The to-go ordering system created a parallel revenue stream capturing takeout demand, supporting sales during slower in-person periods, and diversifying payment methods (Card, Cash, Gift Card, Cash App, Afterpay).",
+        "A parallel takeout channel smoothed quieter dine-in periods, while diversified payments (Card, Cash, Gift Card, Cash App, Afterpay) broadened customer reach.",
     },
   ],
   conclusion:
-    "The implementation of our dual-pronged approach—digital marketing and an online ordering system—transformed Bridges from a business generating modest revenue into an enterprise with over $800,000 in annual gross sales. Convenience-focused online ordering alongside targeted digital marketing attracted more customers and encouraged higher individual spending across both in-person and digital channels.",
+    "Aligning digital demand generation with frictionless online ordering turned a $212K single-channel business into an $800K+ multi-channel operation. When acquisition campaigns feed directly into a conversion-optimised product experience, both customer volume and order value scale together.",
   annualLedger: [
     {
       year: "2018",
@@ -106,7 +106,7 @@ export const bridgesCaseStudyData = {
       wixOnlineSales: 51914,
       wixOrders: 3431,
       wixYoY: "Baseline",
-      phase: "Natural growth pre-launch",
+      phase: "Pre-launch baseline",
     },
     {
       year: "2022",
@@ -118,7 +118,7 @@ export const bridgesCaseStudyData = {
       wixOnlineSales: 109700,
       wixOrders: 2983,
       wixYoY: "+111%",
-      phase: "Explosive Growth (Jan 2022 Launch)",
+      phase: "Breakout Growth (Jan 2022 Launch)",
     },
     {
       year: "2023",
@@ -130,7 +130,7 @@ export const bridgesCaseStudyData = {
       wixOnlineSales: 159800,
       wixOrders: 4537,
       wixYoY: "+46%",
-      phase: "Sustained Growth",
+      phase: "Channel Scaling",
     },
     {
       year: "2024",
@@ -142,7 +142,7 @@ export const bridgesCaseStudyData = {
       wixOnlineSales: 195400,
       wixOrders: 4959,
       wixYoY: "+22%",
-      phase: "Stabilization",
+      phase: "Maturity & Retention",
     },
   ] satisfies BridgesYearRecord[],
   wix2025Ytd: {

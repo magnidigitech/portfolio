@@ -3,56 +3,76 @@
 import { useState } from "react";
 import { Layers } from "lucide-react";
 import { TiltCard } from "@/components/TiltCard";
-import { heroData, skillGroups } from "@/data/portfolio";
+import { skillGroups } from "@/data/portfolio";
+
+const recruiterPoints = [
+  {
+    label: "UK Availability",
+    value: "Relocating to Edinburgh (20 Dec 2026) · Right to Work 2026–2028",
+  },
+  {
+    label: "Performance & Paid Media",
+    value: "Google Ads, Meta Ads, GA4 & conversion-optimised funnels",
+  },
+  {
+    label: "Commercial Growth",
+    value: "Scaled Bridges to $800K+ annual sales (+186% YoY) & 523 event leads",
+  },
+  {
+    label: "Content & Brand Delivery",
+    value: "6.17M organic views in 90 days across 15 managed brand accounts",
+  },
+  {
+    label: "Technical Edge",
+    value: "Full-stack Next.js, React, TypeScript, Wix/WordPress & Azure",
+  },
+];
 
 export function HeroPillarDossier() {
   return (
     <div className="relative">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-3 -right-3 inset-x-3 top-3 rounded-[1.5rem] border border-[#d0cec7] bg-[#efede7]"
+        className="pointer-events-none absolute -bottom-3 -right-3 inset-x-3 top-3 rounded-[1.5rem] border border-[#e8e7e3] bg-[#efede7]"
       />
 
       <TiltCard
-        maxTilt={4}
-        variant="dark"
+        maxTilt={3.5}
+        variant="light"
         className="hero-depth-card relative overflow-hidden p-7 sm:p-8"
       >
-        <div className="flex items-center justify-between border-b border-white/10 pb-4">
-          <span className="font-display text-lg font-extrabold tracking-tight text-[#f6f5f1]">
+        <div className="flex items-center justify-between border-b border-[#e8e7e3] pb-4">
+          <span className="font-display text-lg font-extrabold tracking-tight text-[#202020]">
             VVG<span className="text-[#1e3a5f]">.</span>
           </span>
-          <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-0.5 font-mono text-[11px] font-medium text-[#e8e7e3]">
+          <span className="inline-flex items-center gap-2 rounded-full border border-[#c5d3e3] bg-[#edf2f7] px-3 py-0.5 font-mono text-[11px] font-medium text-[#1e3a5f]">
             <span
               aria-hidden="true"
               className="h-1.5 w-1.5 rounded-full bg-[#1e3a5f]"
             />
-            Digital Marketer · Builder
+            At a Glance
           </span>
         </div>
 
-        <p className="mt-5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#a3a3a3]">
-          Core Focus Mix
+        <p className="mt-5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#616161]">
+          What I Bring to a UK Team
         </p>
 
-        <div className="mt-4 space-y-4">
-          {heroData.focusPillars.map((pillar) => (
+        <dl className="mt-4 space-y-3">
+          {recruiterPoints.map((point) => (
             <div
-              key={pillar.area}
-              className="rounded-xl border border-white/10 bg-white/[0.04] p-4"
+              key={point.label}
+              className="rounded-xl border border-[#e8e7e3] bg-[#f6f5f1] px-4 py-3"
             >
-              <div className="flex items-baseline justify-between gap-2">
-                <span className="font-display text-sm font-semibold text-[#f6f5f1]">
-                  {pillar.area}
-                </span>
-                <span className="font-stats text-lg font-bold text-[#93b4d8]">
-                  {pillar.share}
-                </span>
-              </div>
-              <p className="mt-1 text-xs text-[#a3a3a3]">{pillar.detail}</p>
+              <dt className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1e3a5f]">
+                {point.label}
+              </dt>
+              <dd className="mt-1 text-xs font-medium leading-relaxed text-[#202020] sm:text-[13px]">
+                {point.value}
+              </dd>
             </div>
           ))}
-        </div>
+        </dl>
       </TiltCard>
     </div>
   );
